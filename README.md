@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Research1 — Beginner-Friendly RAG Chunking Benchmark
 
 This project compares four common chunking methods in a small retrieval pipeline:
@@ -69,3 +70,7 @@ Edit `config.json` to change:
 The included corpus is small and illustrative. It is only for checking that the code runs. For a research paper, replace it with a sufficiently large, legally usable and cited corpus. Create or independently review relevance labels. Keep the embedding model, chunk size policy, retrieval K and all other settings consistent across methods. Report the dataset, parameters, limitations and results transparently.
 
 The benchmark evaluates retrieval, not the quality of generated answers. It does not establish that any method is universally better.
+=======
+# RAG-Benchmarking-Framework
+A comparative study of fixed, recursive, sentence-based and semantic chunking strategies for RAG retrieval.
+>>>>>>> 8d640a47679617556c1f5e540d5e3b6caf1349b6
