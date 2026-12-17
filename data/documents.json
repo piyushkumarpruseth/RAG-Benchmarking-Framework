@@ -1,0 +1,2502 @@
+[
+  {
+    "doc_id": "computer_science_caching_01",
+    "source": "computer_science/caching/note_01",
+    "text": "Overview: Caching stores frequently used data in a faster location so later requests can be served with lower latency. Example note 1: consider how cache hit relates to cache miss in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_caching_02",
+    "source": "computer_science/caching/note_02",
+    "text": "Key idea: Caching stores frequently used data in a faster location so later requests can be served with lower latency. In this note, the main terms are cache hit, cache miss. Example note 2: consider how cache miss relates to eviction policy in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_caching_03",
+    "source": "computer_science/caching/note_03",
+    "text": "Study note: Caching stores frequently used data in a faster location so later requests can be served with lower latency. Important related concepts include eviction policy, memory hierarchy. Example note 3: consider how eviction policy relates to memory hierarchy in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_caching_04",
+    "source": "computer_science/caching/note_04",
+    "text": "Application: Caching stores frequently used data in a faster location so later requests can be served with lower latency. This concept is useful when explaining cache hit and cache miss. Example note 4: consider how memory hierarchy relates to cache hit in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_caching_05",
+    "source": "computer_science/caching/note_05",
+    "text": "Definition and context: Caching stores frequently used data in a faster location so later requests can be served with lower latency. It is often discussed alongside eviction policy and memory hierarchy. Example note 5: consider how cache hit relates to cache miss in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_caching_06",
+    "source": "computer_science/caching/note_06",
+    "text": "Overview: Caching stores frequently used data in a faster location so later requests can be served with lower latency. Example note 6: consider how cache miss relates to eviction policy in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_caching_07",
+    "source": "computer_science/caching/note_07",
+    "text": "Key idea: Caching stores frequently used data in a faster location so later requests can be served with lower latency. In this note, the main terms are cache hit, cache miss. Example note 7: consider how eviction policy relates to memory hierarchy in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_caching_08",
+    "source": "computer_science/caching/note_08",
+    "text": "Study note: Caching stores frequently used data in a faster location so later requests can be served with lower latency. Important related concepts include eviction policy, memory hierarchy. Example note 8: consider how memory hierarchy relates to cache hit in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_caching_09",
+    "source": "computer_science/caching/note_09",
+    "text": "Application: Caching stores frequently used data in a faster location so later requests can be served with lower latency. This concept is useful when explaining cache hit and cache miss. Example note 9: consider how cache hit relates to cache miss in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_caching_10",
+    "source": "computer_science/caching/note_10",
+    "text": "Definition and context: Caching stores frequently used data in a faster location so later requests can be served with lower latency. It is often discussed alongside eviction policy and memory hierarchy. Example note 10: consider how cache miss relates to eviction policy in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_database_index_01",
+    "source": "computer_science/database_index/note_01",
+    "text": "Overview: A database index is an auxiliary structure that helps a database locate rows without scanning every record. Example note 1: consider how B-tree relates to lookup in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_database_index_02",
+    "source": "computer_science/database_index/note_02",
+    "text": "Key idea: A database index is an auxiliary structure that helps a database locate rows without scanning every record. In this note, the main terms are B-tree, lookup. Example note 2: consider how lookup relates to write overhead in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_database_index_03",
+    "source": "computer_science/database_index/note_03",
+    "text": "Study note: A database index is an auxiliary structure that helps a database locate rows without scanning every record. Important related concepts include write overhead, query planning. Example note 3: consider how write overhead relates to query planning in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_database_index_04",
+    "source": "computer_science/database_index/note_04",
+    "text": "Application: A database index is an auxiliary structure that helps a database locate rows without scanning every record. This concept is useful when explaining B-tree and lookup. Example note 4: consider how query planning relates to B-tree in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_database_index_05",
+    "source": "computer_science/database_index/note_05",
+    "text": "Definition and context: A database index is an auxiliary structure that helps a database locate rows without scanning every record. It is often discussed alongside write overhead and query planning. Example note 5: consider how B-tree relates to lookup in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_database_index_06",
+    "source": "computer_science/database_index/note_06",
+    "text": "Overview: A database index is an auxiliary structure that helps a database locate rows without scanning every record. Example note 6: consider how lookup relates to write overhead in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_database_index_07",
+    "source": "computer_science/database_index/note_07",
+    "text": "Key idea: A database index is an auxiliary structure that helps a database locate rows without scanning every record. In this note, the main terms are B-tree, lookup. Example note 7: consider how write overhead relates to query planning in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_database_index_08",
+    "source": "computer_science/database_index/note_08",
+    "text": "Study note: A database index is an auxiliary structure that helps a database locate rows without scanning every record. Important related concepts include write overhead, query planning. Example note 8: consider how query planning relates to B-tree in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_database_index_09",
+    "source": "computer_science/database_index/note_09",
+    "text": "Application: A database index is an auxiliary structure that helps a database locate rows without scanning every record. This concept is useful when explaining B-tree and lookup. Example note 9: consider how B-tree relates to lookup in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_database_index_10",
+    "source": "computer_science/database_index/note_10",
+    "text": "Definition and context: A database index is an auxiliary structure that helps a database locate rows without scanning every record. It is often discussed alongside write overhead and query planning. Example note 10: consider how lookup relates to write overhead in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_load_balancing_01",
+    "source": "computer_science/load_balancing/note_01",
+    "text": "Overview: Load balancing distributes incoming requests across multiple servers to improve availability and resource use. Example note 1: consider how round robin relates to health check in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_load_balancing_02",
+    "source": "computer_science/load_balancing/note_02",
+    "text": "Key idea: Load balancing distributes incoming requests across multiple servers to improve availability and resource use. In this note, the main terms are round robin, health check. Example note 2: consider how health check relates to traffic distribution in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_load_balancing_03",
+    "source": "computer_science/load_balancing/note_03",
+    "text": "Study note: Load balancing distributes incoming requests across multiple servers to improve availability and resource use. Important related concepts include traffic distribution, failover. Example note 3: consider how traffic distribution relates to failover in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_load_balancing_04",
+    "source": "computer_science/load_balancing/note_04",
+    "text": "Application: Load balancing distributes incoming requests across multiple servers to improve availability and resource use. This concept is useful when explaining round robin and health check. Example note 4: consider how failover relates to round robin in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_load_balancing_05",
+    "source": "computer_science/load_balancing/note_05",
+    "text": "Definition and context: Load balancing distributes incoming requests across multiple servers to improve availability and resource use. It is often discussed alongside traffic distribution and failover. Example note 5: consider how round robin relates to health check in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_load_balancing_06",
+    "source": "computer_science/load_balancing/note_06",
+    "text": "Overview: Load balancing distributes incoming requests across multiple servers to improve availability and resource use. Example note 6: consider how health check relates to traffic distribution in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_load_balancing_07",
+    "source": "computer_science/load_balancing/note_07",
+    "text": "Key idea: Load balancing distributes incoming requests across multiple servers to improve availability and resource use. In this note, the main terms are round robin, health check. Example note 7: consider how traffic distribution relates to failover in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_load_balancing_08",
+    "source": "computer_science/load_balancing/note_08",
+    "text": "Study note: Load balancing distributes incoming requests across multiple servers to improve availability and resource use. Important related concepts include traffic distribution, failover. Example note 8: consider how failover relates to round robin in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_load_balancing_09",
+    "source": "computer_science/load_balancing/note_09",
+    "text": "Application: Load balancing distributes incoming requests across multiple servers to improve availability and resource use. This concept is useful when explaining round robin and health check. Example note 9: consider how round robin relates to health check in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_load_balancing_10",
+    "source": "computer_science/load_balancing/note_10",
+    "text": "Definition and context: Load balancing distributes incoming requests across multiple servers to improve availability and resource use. It is often discussed alongside traffic distribution and failover. Example note 10: consider how health check relates to traffic distribution in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_containerization_01",
+    "source": "computer_science/containerization/note_01",
+    "text": "Overview: Containerization packages an application with its dependencies so it can run consistently across environments. Example note 1: consider how image relates to container in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_containerization_02",
+    "source": "computer_science/containerization/note_02",
+    "text": "Key idea: Containerization packages an application with its dependencies so it can run consistently across environments. In this note, the main terms are image, container. Example note 2: consider how container relates to runtime in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_containerization_03",
+    "source": "computer_science/containerization/note_03",
+    "text": "Study note: Containerization packages an application with its dependencies so it can run consistently across environments. Important related concepts include runtime, isolation. Example note 3: consider how runtime relates to isolation in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_containerization_04",
+    "source": "computer_science/containerization/note_04",
+    "text": "Application: Containerization packages an application with its dependencies so it can run consistently across environments. This concept is useful when explaining image and container. Example note 4: consider how isolation relates to image in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_containerization_05",
+    "source": "computer_science/containerization/note_05",
+    "text": "Definition and context: Containerization packages an application with its dependencies so it can run consistently across environments. It is often discussed alongside runtime and isolation. Example note 5: consider how image relates to container in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_containerization_06",
+    "source": "computer_science/containerization/note_06",
+    "text": "Overview: Containerization packages an application with its dependencies so it can run consistently across environments. Example note 6: consider how container relates to runtime in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_containerization_07",
+    "source": "computer_science/containerization/note_07",
+    "text": "Key idea: Containerization packages an application with its dependencies so it can run consistently across environments. In this note, the main terms are image, container. Example note 7: consider how runtime relates to isolation in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_containerization_08",
+    "source": "computer_science/containerization/note_08",
+    "text": "Study note: Containerization packages an application with its dependencies so it can run consistently across environments. Important related concepts include runtime, isolation. Example note 8: consider how isolation relates to image in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_containerization_09",
+    "source": "computer_science/containerization/note_09",
+    "text": "Application: Containerization packages an application with its dependencies so it can run consistently across environments. This concept is useful when explaining image and container. Example note 9: consider how image relates to container in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_containerization_10",
+    "source": "computer_science/containerization/note_10",
+    "text": "Definition and context: Containerization packages an application with its dependencies so it can run consistently across environments. It is often discussed alongside runtime and isolation. Example note 10: consider how container relates to runtime in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_version_control_01",
+    "source": "computer_science/version_control/note_01",
+    "text": "Overview: Version control records changes to files and supports collaboration, branching, and recovery of earlier states. Example note 1: consider how commit relates to branch in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_version_control_02",
+    "source": "computer_science/version_control/note_02",
+    "text": "Key idea: Version control records changes to files and supports collaboration, branching, and recovery of earlier states. In this note, the main terms are commit, branch. Example note 2: consider how branch relates to merge in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_version_control_03",
+    "source": "computer_science/version_control/note_03",
+    "text": "Study note: Version control records changes to files and supports collaboration, branching, and recovery of earlier states. Important related concepts include merge, repository. Example note 3: consider how merge relates to repository in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_version_control_04",
+    "source": "computer_science/version_control/note_04",
+    "text": "Application: Version control records changes to files and supports collaboration, branching, and recovery of earlier states. This concept is useful when explaining commit and branch. Example note 4: consider how repository relates to commit in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_version_control_05",
+    "source": "computer_science/version_control/note_05",
+    "text": "Definition and context: Version control records changes to files and supports collaboration, branching, and recovery of earlier states. It is often discussed alongside merge and repository. Example note 5: consider how commit relates to branch in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_version_control_06",
+    "source": "computer_science/version_control/note_06",
+    "text": "Overview: Version control records changes to files and supports collaboration, branching, and recovery of earlier states. Example note 6: consider how branch relates to merge in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_version_control_07",
+    "source": "computer_science/version_control/note_07",
+    "text": "Key idea: Version control records changes to files and supports collaboration, branching, and recovery of earlier states. In this note, the main terms are commit, branch. Example note 7: consider how merge relates to repository in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_version_control_08",
+    "source": "computer_science/version_control/note_08",
+    "text": "Study note: Version control records changes to files and supports collaboration, branching, and recovery of earlier states. Important related concepts include merge, repository. Example note 8: consider how repository relates to commit in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_version_control_09",
+    "source": "computer_science/version_control/note_09",
+    "text": "Application: Version control records changes to files and supports collaboration, branching, and recovery of earlier states. This concept is useful when explaining commit and branch. Example note 9: consider how commit relates to branch in a classroom explanation."
+  },
+  {
+    "doc_id": "computer_science_version_control_10",
+    "source": "computer_science/version_control/note_10",
+    "text": "Definition and context: Version control records changes to files and supports collaboration, branching, and recovery of earlier states. It is often discussed alongside merge and repository. Example note 10: consider how branch relates to merge in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_overfitting_01",
+    "source": "machine_learning/overfitting/note_01",
+    "text": "Overview: Overfitting occurs when a model learns details of its training examples that do not generalize well to new data. Example note 1: consider how training error relates to validation set in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_overfitting_02",
+    "source": "machine_learning/overfitting/note_02",
+    "text": "Key idea: Overfitting occurs when a model learns details of its training examples that do not generalize well to new data. In this note, the main terms are training error, validation set. Example note 2: consider how validation set relates to regularization in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_overfitting_03",
+    "source": "machine_learning/overfitting/note_03",
+    "text": "Study note: Overfitting occurs when a model learns details of its training examples that do not generalize well to new data. Important related concepts include regularization, generalization. Example note 3: consider how regularization relates to generalization in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_overfitting_04",
+    "source": "machine_learning/overfitting/note_04",
+    "text": "Application: Overfitting occurs when a model learns details of its training examples that do not generalize well to new data. This concept is useful when explaining training error and validation set. Example note 4: consider how generalization relates to training error in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_overfitting_05",
+    "source": "machine_learning/overfitting/note_05",
+    "text": "Definition and context: Overfitting occurs when a model learns details of its training examples that do not generalize well to new data. It is often discussed alongside regularization and generalization. Example note 5: consider how training error relates to validation set in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_overfitting_06",
+    "source": "machine_learning/overfitting/note_06",
+    "text": "Overview: Overfitting occurs when a model learns details of its training examples that do not generalize well to new data. Example note 6: consider how validation set relates to regularization in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_overfitting_07",
+    "source": "machine_learning/overfitting/note_07",
+    "text": "Key idea: Overfitting occurs when a model learns details of its training examples that do not generalize well to new data. In this note, the main terms are training error, validation set. Example note 7: consider how regularization relates to generalization in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_overfitting_08",
+    "source": "machine_learning/overfitting/note_08",
+    "text": "Study note: Overfitting occurs when a model learns details of its training examples that do not generalize well to new data. Important related concepts include regularization, generalization. Example note 8: consider how generalization relates to training error in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_overfitting_09",
+    "source": "machine_learning/overfitting/note_09",
+    "text": "Application: Overfitting occurs when a model learns details of its training examples that do not generalize well to new data. This concept is useful when explaining training error and validation set. Example note 9: consider how training error relates to validation set in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_overfitting_10",
+    "source": "machine_learning/overfitting/note_10",
+    "text": "Definition and context: Overfitting occurs when a model learns details of its training examples that do not generalize well to new data. It is often discussed alongside regularization and generalization. Example note 10: consider how validation set relates to regularization in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_gradient_descent_01",
+    "source": "machine_learning/gradient_descent/note_01",
+    "text": "Overview: Gradient descent updates model parameters in the direction that reduces a chosen loss function. Example note 1: consider how learning rate relates to gradient in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_gradient_descent_02",
+    "source": "machine_learning/gradient_descent/note_02",
+    "text": "Key idea: Gradient descent updates model parameters in the direction that reduces a chosen loss function. In this note, the main terms are learning rate, gradient. Example note 2: consider how gradient relates to parameter update in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_gradient_descent_03",
+    "source": "machine_learning/gradient_descent/note_03",
+    "text": "Study note: Gradient descent updates model parameters in the direction that reduces a chosen loss function. Important related concepts include parameter update, convergence. Example note 3: consider how parameter update relates to convergence in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_gradient_descent_04",
+    "source": "machine_learning/gradient_descent/note_04",
+    "text": "Application: Gradient descent updates model parameters in the direction that reduces a chosen loss function. This concept is useful when explaining learning rate and gradient. Example note 4: consider how convergence relates to learning rate in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_gradient_descent_05",
+    "source": "machine_learning/gradient_descent/note_05",
+    "text": "Definition and context: Gradient descent updates model parameters in the direction that reduces a chosen loss function. It is often discussed alongside parameter update and convergence. Example note 5: consider how learning rate relates to gradient in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_gradient_descent_06",
+    "source": "machine_learning/gradient_descent/note_06",
+    "text": "Overview: Gradient descent updates model parameters in the direction that reduces a chosen loss function. Example note 6: consider how gradient relates to parameter update in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_gradient_descent_07",
+    "source": "machine_learning/gradient_descent/note_07",
+    "text": "Key idea: Gradient descent updates model parameters in the direction that reduces a chosen loss function. In this note, the main terms are learning rate, gradient. Example note 7: consider how parameter update relates to convergence in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_gradient_descent_08",
+    "source": "machine_learning/gradient_descent/note_08",
+    "text": "Study note: Gradient descent updates model parameters in the direction that reduces a chosen loss function. Important related concepts include parameter update, convergence. Example note 8: consider how convergence relates to learning rate in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_gradient_descent_09",
+    "source": "machine_learning/gradient_descent/note_09",
+    "text": "Application: Gradient descent updates model parameters in the direction that reduces a chosen loss function. This concept is useful when explaining learning rate and gradient. Example note 9: consider how learning rate relates to gradient in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_gradient_descent_10",
+    "source": "machine_learning/gradient_descent/note_10",
+    "text": "Definition and context: Gradient descent updates model parameters in the direction that reduces a chosen loss function. It is often discussed alongside parameter update and convergence. Example note 10: consider how gradient relates to parameter update in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_precision_recall_01",
+    "source": "machine_learning/precision_recall/note_01",
+    "text": "Overview: Precision measures the fraction of retrieved positive predictions that are relevant, while recall measures the fraction of relevant items retrieved. Example note 1: consider how false positive relates to false negative in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_precision_recall_02",
+    "source": "machine_learning/precision_recall/note_02",
+    "text": "Key idea: Precision measures the fraction of retrieved positive predictions that are relevant, while recall measures the fraction of relevant items retrieved. In this note, the main terms are false positive, false negative. Example note 2: consider how false negative relates to retrieval in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_precision_recall_03",
+    "source": "machine_learning/precision_recall/note_03",
+    "text": "Study note: Precision measures the fraction of retrieved positive predictions that are relevant, while recall measures the fraction of relevant items retrieved. Important related concepts include retrieval, classification. Example note 3: consider how retrieval relates to classification in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_precision_recall_04",
+    "source": "machine_learning/precision_recall/note_04",
+    "text": "Application: Precision measures the fraction of retrieved positive predictions that are relevant, while recall measures the fraction of relevant items retrieved. This concept is useful when explaining false positive and false negative. Example note 4: consider how classification relates to false positive in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_precision_recall_05",
+    "source": "machine_learning/precision_recall/note_05",
+    "text": "Definition and context: Precision measures the fraction of retrieved positive predictions that are relevant, while recall measures the fraction of relevant items retrieved. It is often discussed alongside retrieval and classification. Example note 5: consider how false positive relates to false negative in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_precision_recall_06",
+    "source": "machine_learning/precision_recall/note_06",
+    "text": "Overview: Precision measures the fraction of retrieved positive predictions that are relevant, while recall measures the fraction of relevant items retrieved. Example note 6: consider how false negative relates to retrieval in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_precision_recall_07",
+    "source": "machine_learning/precision_recall/note_07",
+    "text": "Key idea: Precision measures the fraction of retrieved positive predictions that are relevant, while recall measures the fraction of relevant items retrieved. In this note, the main terms are false positive, false negative. Example note 7: consider how retrieval relates to classification in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_precision_recall_08",
+    "source": "machine_learning/precision_recall/note_08",
+    "text": "Study note: Precision measures the fraction of retrieved positive predictions that are relevant, while recall measures the fraction of relevant items retrieved. Important related concepts include retrieval, classification. Example note 8: consider how classification relates to false positive in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_precision_recall_09",
+    "source": "machine_learning/precision_recall/note_09",
+    "text": "Application: Precision measures the fraction of retrieved positive predictions that are relevant, while recall measures the fraction of relevant items retrieved. This concept is useful when explaining false positive and false negative. Example note 9: consider how false positive relates to false negative in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_precision_recall_10",
+    "source": "machine_learning/precision_recall/note_10",
+    "text": "Definition and context: Precision measures the fraction of retrieved positive predictions that are relevant, while recall measures the fraction of relevant items retrieved. It is often discussed alongside retrieval and classification. Example note 10: consider how false negative relates to retrieval in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_embeddings_01",
+    "source": "machine_learning/embeddings/note_01",
+    "text": "Overview: An embedding represents an item as a numeric vector so semantic similarity can be estimated geometrically. Example note 1: consider how vector relates to cosine similarity in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_embeddings_02",
+    "source": "machine_learning/embeddings/note_02",
+    "text": "Key idea: An embedding represents an item as a numeric vector so semantic similarity can be estimated geometrically. In this note, the main terms are vector, cosine similarity. Example note 2: consider how cosine similarity relates to semantic search in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_embeddings_03",
+    "source": "machine_learning/embeddings/note_03",
+    "text": "Study note: An embedding represents an item as a numeric vector so semantic similarity can be estimated geometrically. Important related concepts include semantic search, representation. Example note 3: consider how semantic search relates to representation in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_embeddings_04",
+    "source": "machine_learning/embeddings/note_04",
+    "text": "Application: An embedding represents an item as a numeric vector so semantic similarity can be estimated geometrically. This concept is useful when explaining vector and cosine similarity. Example note 4: consider how representation relates to vector in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_embeddings_05",
+    "source": "machine_learning/embeddings/note_05",
+    "text": "Definition and context: An embedding represents an item as a numeric vector so semantic similarity can be estimated geometrically. It is often discussed alongside semantic search and representation. Example note 5: consider how vector relates to cosine similarity in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_embeddings_06",
+    "source": "machine_learning/embeddings/note_06",
+    "text": "Overview: An embedding represents an item as a numeric vector so semantic similarity can be estimated geometrically. Example note 6: consider how cosine similarity relates to semantic search in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_embeddings_07",
+    "source": "machine_learning/embeddings/note_07",
+    "text": "Key idea: An embedding represents an item as a numeric vector so semantic similarity can be estimated geometrically. In this note, the main terms are vector, cosine similarity. Example note 7: consider how semantic search relates to representation in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_embeddings_08",
+    "source": "machine_learning/embeddings/note_08",
+    "text": "Study note: An embedding represents an item as a numeric vector so semantic similarity can be estimated geometrically. Important related concepts include semantic search, representation. Example note 8: consider how representation relates to vector in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_embeddings_09",
+    "source": "machine_learning/embeddings/note_09",
+    "text": "Application: An embedding represents an item as a numeric vector so semantic similarity can be estimated geometrically. This concept is useful when explaining vector and cosine similarity. Example note 9: consider how vector relates to cosine similarity in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_embeddings_10",
+    "source": "machine_learning/embeddings/note_10",
+    "text": "Definition and context: An embedding represents an item as a numeric vector so semantic similarity can be estimated geometrically. It is often discussed alongside semantic search and representation. Example note 10: consider how cosine similarity relates to semantic search in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_data_leakage_01",
+    "source": "machine_learning/data_leakage/note_01",
+    "text": "Overview: Data leakage happens when information unavailable at prediction time improperly influences model training or evaluation. Example note 1: consider how train-test split relates to target leakage in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_data_leakage_02",
+    "source": "machine_learning/data_leakage/note_02",
+    "text": "Key idea: Data leakage happens when information unavailable at prediction time improperly influences model training or evaluation. In this note, the main terms are train-test split, target leakage. Example note 2: consider how target leakage relates to evaluation in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_data_leakage_03",
+    "source": "machine_learning/data_leakage/note_03",
+    "text": "Study note: Data leakage happens when information unavailable at prediction time improperly influences model training or evaluation. Important related concepts include evaluation, generalization. Example note 3: consider how evaluation relates to generalization in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_data_leakage_04",
+    "source": "machine_learning/data_leakage/note_04",
+    "text": "Application: Data leakage happens when information unavailable at prediction time improperly influences model training or evaluation. This concept is useful when explaining train-test split and target leakage. Example note 4: consider how generalization relates to train-test split in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_data_leakage_05",
+    "source": "machine_learning/data_leakage/note_05",
+    "text": "Definition and context: Data leakage happens when information unavailable at prediction time improperly influences model training or evaluation. It is often discussed alongside evaluation and generalization. Example note 5: consider how train-test split relates to target leakage in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_data_leakage_06",
+    "source": "machine_learning/data_leakage/note_06",
+    "text": "Overview: Data leakage happens when information unavailable at prediction time improperly influences model training or evaluation. Example note 6: consider how target leakage relates to evaluation in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_data_leakage_07",
+    "source": "machine_learning/data_leakage/note_07",
+    "text": "Key idea: Data leakage happens when information unavailable at prediction time improperly influences model training or evaluation. In this note, the main terms are train-test split, target leakage. Example note 7: consider how evaluation relates to generalization in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_data_leakage_08",
+    "source": "machine_learning/data_leakage/note_08",
+    "text": "Study note: Data leakage happens when information unavailable at prediction time improperly influences model training or evaluation. Important related concepts include evaluation, generalization. Example note 8: consider how generalization relates to train-test split in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_data_leakage_09",
+    "source": "machine_learning/data_leakage/note_09",
+    "text": "Application: Data leakage happens when information unavailable at prediction time improperly influences model training or evaluation. This concept is useful when explaining train-test split and target leakage. Example note 9: consider how train-test split relates to target leakage in a classroom explanation."
+  },
+  {
+    "doc_id": "machine_learning_data_leakage_10",
+    "source": "machine_learning/data_leakage/note_10",
+    "text": "Definition and context: Data leakage happens when information unavailable at prediction time improperly influences model training or evaluation. It is often discussed alongside evaluation and generalization. Example note 10: consider how target leakage relates to evaluation in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_derivative_01",
+    "source": "mathematics/derivative/note_01",
+    "text": "Overview: A derivative describes the instantaneous rate at which a function changes with respect to its input. Example note 1: consider how slope relates to limit in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_derivative_02",
+    "source": "mathematics/derivative/note_02",
+    "text": "Key idea: A derivative describes the instantaneous rate at which a function changes with respect to its input. In this note, the main terms are slope, limit. Example note 2: consider how limit relates to rate of change in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_derivative_03",
+    "source": "mathematics/derivative/note_03",
+    "text": "Study note: A derivative describes the instantaneous rate at which a function changes with respect to its input. Important related concepts include rate of change, tangent. Example note 3: consider how rate of change relates to tangent in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_derivative_04",
+    "source": "mathematics/derivative/note_04",
+    "text": "Application: A derivative describes the instantaneous rate at which a function changes with respect to its input. This concept is useful when explaining slope and limit. Example note 4: consider how tangent relates to slope in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_derivative_05",
+    "source": "mathematics/derivative/note_05",
+    "text": "Definition and context: A derivative describes the instantaneous rate at which a function changes with respect to its input. It is often discussed alongside rate of change and tangent. Example note 5: consider how slope relates to limit in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_derivative_06",
+    "source": "mathematics/derivative/note_06",
+    "text": "Overview: A derivative describes the instantaneous rate at which a function changes with respect to its input. Example note 6: consider how limit relates to rate of change in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_derivative_07",
+    "source": "mathematics/derivative/note_07",
+    "text": "Key idea: A derivative describes the instantaneous rate at which a function changes with respect to its input. In this note, the main terms are slope, limit. Example note 7: consider how rate of change relates to tangent in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_derivative_08",
+    "source": "mathematics/derivative/note_08",
+    "text": "Study note: A derivative describes the instantaneous rate at which a function changes with respect to its input. Important related concepts include rate of change, tangent. Example note 8: consider how tangent relates to slope in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_derivative_09",
+    "source": "mathematics/derivative/note_09",
+    "text": "Application: A derivative describes the instantaneous rate at which a function changes with respect to its input. This concept is useful when explaining slope and limit. Example note 9: consider how slope relates to limit in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_derivative_10",
+    "source": "mathematics/derivative/note_10",
+    "text": "Definition and context: A derivative describes the instantaneous rate at which a function changes with respect to its input. It is often discussed alongside rate of change and tangent. Example note 10: consider how limit relates to rate of change in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_eigenvalue_01",
+    "source": "mathematics/eigenvalue/note_01",
+    "text": "Overview: An eigenvalue is a scalar that describes how a linear transformation scales a corresponding eigenvector. Example note 1: consider how matrix relates to eigenvector in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_eigenvalue_02",
+    "source": "mathematics/eigenvalue/note_02",
+    "text": "Key idea: An eigenvalue is a scalar that describes how a linear transformation scales a corresponding eigenvector. In this note, the main terms are matrix, eigenvector. Example note 2: consider how eigenvector relates to linear transformation in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_eigenvalue_03",
+    "source": "mathematics/eigenvalue/note_03",
+    "text": "Study note: An eigenvalue is a scalar that describes how a linear transformation scales a corresponding eigenvector. Important related concepts include linear transformation, characteristic equation. Example note 3: consider how linear transformation relates to characteristic equation in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_eigenvalue_04",
+    "source": "mathematics/eigenvalue/note_04",
+    "text": "Application: An eigenvalue is a scalar that describes how a linear transformation scales a corresponding eigenvector. This concept is useful when explaining matrix and eigenvector. Example note 4: consider how characteristic equation relates to matrix in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_eigenvalue_05",
+    "source": "mathematics/eigenvalue/note_05",
+    "text": "Definition and context: An eigenvalue is a scalar that describes how a linear transformation scales a corresponding eigenvector. It is often discussed alongside linear transformation and characteristic equation. Example note 5: consider how matrix relates to eigenvector in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_eigenvalue_06",
+    "source": "mathematics/eigenvalue/note_06",
+    "text": "Overview: An eigenvalue is a scalar that describes how a linear transformation scales a corresponding eigenvector. Example note 6: consider how eigenvector relates to linear transformation in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_eigenvalue_07",
+    "source": "mathematics/eigenvalue/note_07",
+    "text": "Key idea: An eigenvalue is a scalar that describes how a linear transformation scales a corresponding eigenvector. In this note, the main terms are matrix, eigenvector. Example note 7: consider how linear transformation relates to characteristic equation in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_eigenvalue_08",
+    "source": "mathematics/eigenvalue/note_08",
+    "text": "Study note: An eigenvalue is a scalar that describes how a linear transformation scales a corresponding eigenvector. Important related concepts include linear transformation, characteristic equation. Example note 8: consider how characteristic equation relates to matrix in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_eigenvalue_09",
+    "source": "mathematics/eigenvalue/note_09",
+    "text": "Application: An eigenvalue is a scalar that describes how a linear transformation scales a corresponding eigenvector. This concept is useful when explaining matrix and eigenvector. Example note 9: consider how matrix relates to eigenvector in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_eigenvalue_10",
+    "source": "mathematics/eigenvalue/note_10",
+    "text": "Definition and context: An eigenvalue is a scalar that describes how a linear transformation scales a corresponding eigenvector. It is often discussed alongside linear transformation and characteristic equation. Example note 10: consider how eigenvector relates to linear transformation in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_probability_01",
+    "source": "mathematics/probability/note_01",
+    "text": "Overview: Probability quantifies uncertainty on a scale from zero to one under a specified model or experiment. Example note 1: consider how event relates to sample space in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_probability_02",
+    "source": "mathematics/probability/note_02",
+    "text": "Key idea: Probability quantifies uncertainty on a scale from zero to one under a specified model or experiment. In this note, the main terms are event, sample space. Example note 2: consider how sample space relates to random variable in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_probability_03",
+    "source": "mathematics/probability/note_03",
+    "text": "Study note: Probability quantifies uncertainty on a scale from zero to one under a specified model or experiment. Important related concepts include random variable, likelihood. Example note 3: consider how random variable relates to likelihood in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_probability_04",
+    "source": "mathematics/probability/note_04",
+    "text": "Application: Probability quantifies uncertainty on a scale from zero to one under a specified model or experiment. This concept is useful when explaining event and sample space. Example note 4: consider how likelihood relates to event in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_probability_05",
+    "source": "mathematics/probability/note_05",
+    "text": "Definition and context: Probability quantifies uncertainty on a scale from zero to one under a specified model or experiment. It is often discussed alongside random variable and likelihood. Example note 5: consider how event relates to sample space in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_probability_06",
+    "source": "mathematics/probability/note_06",
+    "text": "Overview: Probability quantifies uncertainty on a scale from zero to one under a specified model or experiment. Example note 6: consider how sample space relates to random variable in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_probability_07",
+    "source": "mathematics/probability/note_07",
+    "text": "Key idea: Probability quantifies uncertainty on a scale from zero to one under a specified model or experiment. In this note, the main terms are event, sample space. Example note 7: consider how random variable relates to likelihood in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_probability_08",
+    "source": "mathematics/probability/note_08",
+    "text": "Study note: Probability quantifies uncertainty on a scale from zero to one under a specified model or experiment. Important related concepts include random variable, likelihood. Example note 8: consider how likelihood relates to event in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_probability_09",
+    "source": "mathematics/probability/note_09",
+    "text": "Application: Probability quantifies uncertainty on a scale from zero to one under a specified model or experiment. This concept is useful when explaining event and sample space. Example note 9: consider how event relates to sample space in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_probability_10",
+    "source": "mathematics/probability/note_10",
+    "text": "Definition and context: Probability quantifies uncertainty on a scale from zero to one under a specified model or experiment. It is often discussed alongside random variable and likelihood. Example note 10: consider how sample space relates to random variable in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_integration_01",
+    "source": "mathematics/integration/note_01",
+    "text": "Overview: Integration accumulates quantities and can represent signed area under a curve over an interval. Example note 1: consider how antiderivative relates to definite integral in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_integration_02",
+    "source": "mathematics/integration/note_02",
+    "text": "Key idea: Integration accumulates quantities and can represent signed area under a curve over an interval. In this note, the main terms are antiderivative, definite integral. Example note 2: consider how definite integral relates to area in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_integration_03",
+    "source": "mathematics/integration/note_03",
+    "text": "Study note: Integration accumulates quantities and can represent signed area under a curve over an interval. Important related concepts include area, accumulation. Example note 3: consider how area relates to accumulation in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_integration_04",
+    "source": "mathematics/integration/note_04",
+    "text": "Application: Integration accumulates quantities and can represent signed area under a curve over an interval. This concept is useful when explaining antiderivative and definite integral. Example note 4: consider how accumulation relates to antiderivative in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_integration_05",
+    "source": "mathematics/integration/note_05",
+    "text": "Definition and context: Integration accumulates quantities and can represent signed area under a curve over an interval. It is often discussed alongside area and accumulation. Example note 5: consider how antiderivative relates to definite integral in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_integration_06",
+    "source": "mathematics/integration/note_06",
+    "text": "Overview: Integration accumulates quantities and can represent signed area under a curve over an interval. Example note 6: consider how definite integral relates to area in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_integration_07",
+    "source": "mathematics/integration/note_07",
+    "text": "Key idea: Integration accumulates quantities and can represent signed area under a curve over an interval. In this note, the main terms are antiderivative, definite integral. Example note 7: consider how area relates to accumulation in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_integration_08",
+    "source": "mathematics/integration/note_08",
+    "text": "Study note: Integration accumulates quantities and can represent signed area under a curve over an interval. Important related concepts include area, accumulation. Example note 8: consider how accumulation relates to antiderivative in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_integration_09",
+    "source": "mathematics/integration/note_09",
+    "text": "Application: Integration accumulates quantities and can represent signed area under a curve over an interval. This concept is useful when explaining antiderivative and definite integral. Example note 9: consider how antiderivative relates to definite integral in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_integration_10",
+    "source": "mathematics/integration/note_10",
+    "text": "Definition and context: Integration accumulates quantities and can represent signed area under a curve over an interval. It is often discussed alongside area and accumulation. Example note 10: consider how definite integral relates to area in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_normal_distribution_01",
+    "source": "mathematics/normal_distribution/note_01",
+    "text": "Overview: The normal distribution is a symmetric continuous probability distribution defined by its mean and variance. Example note 1: consider how bell curve relates to standard deviation in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_normal_distribution_02",
+    "source": "mathematics/normal_distribution/note_02",
+    "text": "Key idea: The normal distribution is a symmetric continuous probability distribution defined by its mean and variance. In this note, the main terms are bell curve, standard deviation. Example note 2: consider how standard deviation relates to mean in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_normal_distribution_03",
+    "source": "mathematics/normal_distribution/note_03",
+    "text": "Study note: The normal distribution is a symmetric continuous probability distribution defined by its mean and variance. Important related concepts include mean, z-score. Example note 3: consider how mean relates to z-score in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_normal_distribution_04",
+    "source": "mathematics/normal_distribution/note_04",
+    "text": "Application: The normal distribution is a symmetric continuous probability distribution defined by its mean and variance. This concept is useful when explaining bell curve and standard deviation. Example note 4: consider how z-score relates to bell curve in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_normal_distribution_05",
+    "source": "mathematics/normal_distribution/note_05",
+    "text": "Definition and context: The normal distribution is a symmetric continuous probability distribution defined by its mean and variance. It is often discussed alongside mean and z-score. Example note 5: consider how bell curve relates to standard deviation in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_normal_distribution_06",
+    "source": "mathematics/normal_distribution/note_06",
+    "text": "Overview: The normal distribution is a symmetric continuous probability distribution defined by its mean and variance. Example note 6: consider how standard deviation relates to mean in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_normal_distribution_07",
+    "source": "mathematics/normal_distribution/note_07",
+    "text": "Key idea: The normal distribution is a symmetric continuous probability distribution defined by its mean and variance. In this note, the main terms are bell curve, standard deviation. Example note 7: consider how mean relates to z-score in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_normal_distribution_08",
+    "source": "mathematics/normal_distribution/note_08",
+    "text": "Study note: The normal distribution is a symmetric continuous probability distribution defined by its mean and variance. Important related concepts include mean, z-score. Example note 8: consider how z-score relates to bell curve in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_normal_distribution_09",
+    "source": "mathematics/normal_distribution/note_09",
+    "text": "Application: The normal distribution is a symmetric continuous probability distribution defined by its mean and variance. This concept is useful when explaining bell curve and standard deviation. Example note 9: consider how bell curve relates to standard deviation in a classroom explanation."
+  },
+  {
+    "doc_id": "mathematics_normal_distribution_10",
+    "source": "mathematics/normal_distribution/note_10",
+    "text": "Definition and context: The normal distribution is a symmetric continuous probability distribution defined by its mean and variance. It is often discussed alongside mean and z-score. Example note 10: consider how standard deviation relates to mean in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_newtons_law_01",
+    "source": "physics/newtons_law/note_01",
+    "text": "Overview: Newton's second law states that the net force on an object equals its mass multiplied by its acceleration. Example note 1: consider how force relates to mass in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_newtons_law_02",
+    "source": "physics/newtons_law/note_02",
+    "text": "Key idea: Newton's second law states that the net force on an object equals its mass multiplied by its acceleration. In this note, the main terms are force, mass. Example note 2: consider how mass relates to acceleration in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_newtons_law_03",
+    "source": "physics/newtons_law/note_03",
+    "text": "Study note: Newton's second law states that the net force on an object equals its mass multiplied by its acceleration. Important related concepts include acceleration, dynamics. Example note 3: consider how acceleration relates to dynamics in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_newtons_law_04",
+    "source": "physics/newtons_law/note_04",
+    "text": "Application: Newton's second law states that the net force on an object equals its mass multiplied by its acceleration. This concept is useful when explaining force and mass. Example note 4: consider how dynamics relates to force in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_newtons_law_05",
+    "source": "physics/newtons_law/note_05",
+    "text": "Definition and context: Newton's second law states that the net force on an object equals its mass multiplied by its acceleration. It is often discussed alongside acceleration and dynamics. Example note 5: consider how force relates to mass in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_newtons_law_06",
+    "source": "physics/newtons_law/note_06",
+    "text": "Overview: Newton's second law states that the net force on an object equals its mass multiplied by its acceleration. Example note 6: consider how mass relates to acceleration in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_newtons_law_07",
+    "source": "physics/newtons_law/note_07",
+    "text": "Key idea: Newton's second law states that the net force on an object equals its mass multiplied by its acceleration. In this note, the main terms are force, mass. Example note 7: consider how acceleration relates to dynamics in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_newtons_law_08",
+    "source": "physics/newtons_law/note_08",
+    "text": "Study note: Newton's second law states that the net force on an object equals its mass multiplied by its acceleration. Important related concepts include acceleration, dynamics. Example note 8: consider how dynamics relates to force in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_newtons_law_09",
+    "source": "physics/newtons_law/note_09",
+    "text": "Application: Newton's second law states that the net force on an object equals its mass multiplied by its acceleration. This concept is useful when explaining force and mass. Example note 9: consider how force relates to mass in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_newtons_law_10",
+    "source": "physics/newtons_law/note_10",
+    "text": "Definition and context: Newton's second law states that the net force on an object equals its mass multiplied by its acceleration. It is often discussed alongside acceleration and dynamics. Example note 10: consider how mass relates to acceleration in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_ohms_law_01",
+    "source": "physics/ohms_law/note_01",
+    "text": "Overview: Ohm's law relates voltage, current, and resistance in an electrical circuit under suitable conditions. Example note 1: consider how voltage relates to current in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_ohms_law_02",
+    "source": "physics/ohms_law/note_02",
+    "text": "Key idea: Ohm's law relates voltage, current, and resistance in an electrical circuit under suitable conditions. In this note, the main terms are voltage, current. Example note 2: consider how current relates to resistance in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_ohms_law_03",
+    "source": "physics/ohms_law/note_03",
+    "text": "Study note: Ohm's law relates voltage, current, and resistance in an electrical circuit under suitable conditions. Important related concepts include resistance, circuit. Example note 3: consider how resistance relates to circuit in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_ohms_law_04",
+    "source": "physics/ohms_law/note_04",
+    "text": "Application: Ohm's law relates voltage, current, and resistance in an electrical circuit under suitable conditions. This concept is useful when explaining voltage and current. Example note 4: consider how circuit relates to voltage in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_ohms_law_05",
+    "source": "physics/ohms_law/note_05",
+    "text": "Definition and context: Ohm's law relates voltage, current, and resistance in an electrical circuit under suitable conditions. It is often discussed alongside resistance and circuit. Example note 5: consider how voltage relates to current in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_ohms_law_06",
+    "source": "physics/ohms_law/note_06",
+    "text": "Overview: Ohm's law relates voltage, current, and resistance in an electrical circuit under suitable conditions. Example note 6: consider how current relates to resistance in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_ohms_law_07",
+    "source": "physics/ohms_law/note_07",
+    "text": "Key idea: Ohm's law relates voltage, current, and resistance in an electrical circuit under suitable conditions. In this note, the main terms are voltage, current. Example note 7: consider how resistance relates to circuit in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_ohms_law_08",
+    "source": "physics/ohms_law/note_08",
+    "text": "Study note: Ohm's law relates voltage, current, and resistance in an electrical circuit under suitable conditions. Important related concepts include resistance, circuit. Example note 8: consider how circuit relates to voltage in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_ohms_law_09",
+    "source": "physics/ohms_law/note_09",
+    "text": "Application: Ohm's law relates voltage, current, and resistance in an electrical circuit under suitable conditions. This concept is useful when explaining voltage and current. Example note 9: consider how voltage relates to current in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_ohms_law_10",
+    "source": "physics/ohms_law/note_10",
+    "text": "Definition and context: Ohm's law relates voltage, current, and resistance in an electrical circuit under suitable conditions. It is often discussed alongside resistance and circuit. Example note 10: consider how current relates to resistance in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_refraction_01",
+    "source": "physics/refraction/note_01",
+    "text": "Overview: Refraction is the change in direction of a wave when it enters a medium where its speed differs. Example note 1: consider how Snell's law relates to refractive index in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_refraction_02",
+    "source": "physics/refraction/note_02",
+    "text": "Key idea: Refraction is the change in direction of a wave when it enters a medium where its speed differs. In this note, the main terms are Snell's law, refractive index. Example note 2: consider how refractive index relates to light in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_refraction_03",
+    "source": "physics/refraction/note_03",
+    "text": "Study note: Refraction is the change in direction of a wave when it enters a medium where its speed differs. Important related concepts include light, medium. Example note 3: consider how light relates to medium in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_refraction_04",
+    "source": "physics/refraction/note_04",
+    "text": "Application: Refraction is the change in direction of a wave when it enters a medium where its speed differs. This concept is useful when explaining Snell's law and refractive index. Example note 4: consider how medium relates to Snell's law in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_refraction_05",
+    "source": "physics/refraction/note_05",
+    "text": "Definition and context: Refraction is the change in direction of a wave when it enters a medium where its speed differs. It is often discussed alongside light and medium. Example note 5: consider how Snell's law relates to refractive index in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_refraction_06",
+    "source": "physics/refraction/note_06",
+    "text": "Overview: Refraction is the change in direction of a wave when it enters a medium where its speed differs. Example note 6: consider how refractive index relates to light in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_refraction_07",
+    "source": "physics/refraction/note_07",
+    "text": "Key idea: Refraction is the change in direction of a wave when it enters a medium where its speed differs. In this note, the main terms are Snell's law, refractive index. Example note 7: consider how light relates to medium in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_refraction_08",
+    "source": "physics/refraction/note_08",
+    "text": "Study note: Refraction is the change in direction of a wave when it enters a medium where its speed differs. Important related concepts include light, medium. Example note 8: consider how medium relates to Snell's law in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_refraction_09",
+    "source": "physics/refraction/note_09",
+    "text": "Application: Refraction is the change in direction of a wave when it enters a medium where its speed differs. This concept is useful when explaining Snell's law and refractive index. Example note 9: consider how Snell's law relates to refractive index in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_refraction_10",
+    "source": "physics/refraction/note_10",
+    "text": "Definition and context: Refraction is the change in direction of a wave when it enters a medium where its speed differs. It is often discussed alongside light and medium. Example note 10: consider how refractive index relates to light in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_thermodynamics_01",
+    "source": "physics/thermodynamics/note_01",
+    "text": "Overview: The first law of thermodynamics expresses conservation of energy for a system and its surroundings. Example note 1: consider how internal energy relates to heat in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_thermodynamics_02",
+    "source": "physics/thermodynamics/note_02",
+    "text": "Key idea: The first law of thermodynamics expresses conservation of energy for a system and its surroundings. In this note, the main terms are internal energy, heat. Example note 2: consider how heat relates to work in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_thermodynamics_03",
+    "source": "physics/thermodynamics/note_03",
+    "text": "Study note: The first law of thermodynamics expresses conservation of energy for a system and its surroundings. Important related concepts include work, energy conservation. Example note 3: consider how work relates to energy conservation in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_thermodynamics_04",
+    "source": "physics/thermodynamics/note_04",
+    "text": "Application: The first law of thermodynamics expresses conservation of energy for a system and its surroundings. This concept is useful when explaining internal energy and heat. Example note 4: consider how energy conservation relates to internal energy in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_thermodynamics_05",
+    "source": "physics/thermodynamics/note_05",
+    "text": "Definition and context: The first law of thermodynamics expresses conservation of energy for a system and its surroundings. It is often discussed alongside work and energy conservation. Example note 5: consider how internal energy relates to heat in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_thermodynamics_06",
+    "source": "physics/thermodynamics/note_06",
+    "text": "Overview: The first law of thermodynamics expresses conservation of energy for a system and its surroundings. Example note 6: consider how heat relates to work in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_thermodynamics_07",
+    "source": "physics/thermodynamics/note_07",
+    "text": "Key idea: The first law of thermodynamics expresses conservation of energy for a system and its surroundings. In this note, the main terms are internal energy, heat. Example note 7: consider how work relates to energy conservation in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_thermodynamics_08",
+    "source": "physics/thermodynamics/note_08",
+    "text": "Study note: The first law of thermodynamics expresses conservation of energy for a system and its surroundings. Important related concepts include work, energy conservation. Example note 8: consider how energy conservation relates to internal energy in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_thermodynamics_09",
+    "source": "physics/thermodynamics/note_09",
+    "text": "Application: The first law of thermodynamics expresses conservation of energy for a system and its surroundings. This concept is useful when explaining internal energy and heat. Example note 9: consider how internal energy relates to heat in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_thermodynamics_10",
+    "source": "physics/thermodynamics/note_10",
+    "text": "Definition and context: The first law of thermodynamics expresses conservation of energy for a system and its surroundings. It is often discussed alongside work and energy conservation. Example note 10: consider how heat relates to work in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_momentum_01",
+    "source": "physics/momentum/note_01",
+    "text": "Overview: Linear momentum is the product of an object's mass and velocity and is conserved in an isolated system. Example note 1: consider how mass relates to velocity in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_momentum_02",
+    "source": "physics/momentum/note_02",
+    "text": "Key idea: Linear momentum is the product of an object's mass and velocity and is conserved in an isolated system. In this note, the main terms are mass, velocity. Example note 2: consider how velocity relates to collision in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_momentum_03",
+    "source": "physics/momentum/note_03",
+    "text": "Study note: Linear momentum is the product of an object's mass and velocity and is conserved in an isolated system. Important related concepts include collision, conservation. Example note 3: consider how collision relates to conservation in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_momentum_04",
+    "source": "physics/momentum/note_04",
+    "text": "Application: Linear momentum is the product of an object's mass and velocity and is conserved in an isolated system. This concept is useful when explaining mass and velocity. Example note 4: consider how conservation relates to mass in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_momentum_05",
+    "source": "physics/momentum/note_05",
+    "text": "Definition and context: Linear momentum is the product of an object's mass and velocity and is conserved in an isolated system. It is often discussed alongside collision and conservation. Example note 5: consider how mass relates to velocity in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_momentum_06",
+    "source": "physics/momentum/note_06",
+    "text": "Overview: Linear momentum is the product of an object's mass and velocity and is conserved in an isolated system. Example note 6: consider how velocity relates to collision in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_momentum_07",
+    "source": "physics/momentum/note_07",
+    "text": "Key idea: Linear momentum is the product of an object's mass and velocity and is conserved in an isolated system. In this note, the main terms are mass, velocity. Example note 7: consider how collision relates to conservation in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_momentum_08",
+    "source": "physics/momentum/note_08",
+    "text": "Study note: Linear momentum is the product of an object's mass and velocity and is conserved in an isolated system. Important related concepts include collision, conservation. Example note 8: consider how conservation relates to mass in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_momentum_09",
+    "source": "physics/momentum/note_09",
+    "text": "Application: Linear momentum is the product of an object's mass and velocity and is conserved in an isolated system. This concept is useful when explaining mass and velocity. Example note 9: consider how mass relates to velocity in a classroom explanation."
+  },
+  {
+    "doc_id": "physics_momentum_10",
+    "source": "physics/momentum/note_10",
+    "text": "Definition and context: Linear momentum is the product of an object's mass and velocity and is conserved in an isolated system. It is often discussed alongside collision and conservation. Example note 10: consider how velocity relates to collision in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_photosynthesis_01",
+    "source": "biology/photosynthesis/note_01",
+    "text": "Overview: Photosynthesis converts light energy into chemical energy, using carbon dioxide and water to produce sugars and oxygen. Example note 1: consider how chlorophyll relates to light energy in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_photosynthesis_02",
+    "source": "biology/photosynthesis/note_02",
+    "text": "Key idea: Photosynthesis converts light energy into chemical energy, using carbon dioxide and water to produce sugars and oxygen. In this note, the main terms are chlorophyll, light energy. Example note 2: consider how light energy relates to glucose in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_photosynthesis_03",
+    "source": "biology/photosynthesis/note_03",
+    "text": "Study note: Photosynthesis converts light energy into chemical energy, using carbon dioxide and water to produce sugars and oxygen. Important related concepts include glucose, chloroplast. Example note 3: consider how glucose relates to chloroplast in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_photosynthesis_04",
+    "source": "biology/photosynthesis/note_04",
+    "text": "Application: Photosynthesis converts light energy into chemical energy, using carbon dioxide and water to produce sugars and oxygen. This concept is useful when explaining chlorophyll and light energy. Example note 4: consider how chloroplast relates to chlorophyll in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_photosynthesis_05",
+    "source": "biology/photosynthesis/note_05",
+    "text": "Definition and context: Photosynthesis converts light energy into chemical energy, using carbon dioxide and water to produce sugars and oxygen. It is often discussed alongside glucose and chloroplast. Example note 5: consider how chlorophyll relates to light energy in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_photosynthesis_06",
+    "source": "biology/photosynthesis/note_06",
+    "text": "Overview: Photosynthesis converts light energy into chemical energy, using carbon dioxide and water to produce sugars and oxygen. Example note 6: consider how light energy relates to glucose in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_photosynthesis_07",
+    "source": "biology/photosynthesis/note_07",
+    "text": "Key idea: Photosynthesis converts light energy into chemical energy, using carbon dioxide and water to produce sugars and oxygen. In this note, the main terms are chlorophyll, light energy. Example note 7: consider how glucose relates to chloroplast in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_photosynthesis_08",
+    "source": "biology/photosynthesis/note_08",
+    "text": "Study note: Photosynthesis converts light energy into chemical energy, using carbon dioxide and water to produce sugars and oxygen. Important related concepts include glucose, chloroplast. Example note 8: consider how chloroplast relates to chlorophyll in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_photosynthesis_09",
+    "source": "biology/photosynthesis/note_09",
+    "text": "Application: Photosynthesis converts light energy into chemical energy, using carbon dioxide and water to produce sugars and oxygen. This concept is useful when explaining chlorophyll and light energy. Example note 9: consider how chlorophyll relates to light energy in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_photosynthesis_10",
+    "source": "biology/photosynthesis/note_10",
+    "text": "Definition and context: Photosynthesis converts light energy into chemical energy, using carbon dioxide and water to produce sugars and oxygen. It is often discussed alongside glucose and chloroplast. Example note 10: consider how light energy relates to glucose in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_mitochondria_01",
+    "source": "biology/mitochondria/note_01",
+    "text": "Overview: Mitochondria are cell structures where much of the energy-releasing process of aerobic respiration occurs. Example note 1: consider how ATP relates to cell in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_mitochondria_02",
+    "source": "biology/mitochondria/note_02",
+    "text": "Key idea: Mitochondria are cell structures where much of the energy-releasing process of aerobic respiration occurs. In this note, the main terms are ATP, cell. Example note 2: consider how cell relates to respiration in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_mitochondria_03",
+    "source": "biology/mitochondria/note_03",
+    "text": "Study note: Mitochondria are cell structures where much of the energy-releasing process of aerobic respiration occurs. Important related concepts include respiration, organelle. Example note 3: consider how respiration relates to organelle in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_mitochondria_04",
+    "source": "biology/mitochondria/note_04",
+    "text": "Application: Mitochondria are cell structures where much of the energy-releasing process of aerobic respiration occurs. This concept is useful when explaining ATP and cell. Example note 4: consider how organelle relates to ATP in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_mitochondria_05",
+    "source": "biology/mitochondria/note_05",
+    "text": "Definition and context: Mitochondria are cell structures where much of the energy-releasing process of aerobic respiration occurs. It is often discussed alongside respiration and organelle. Example note 5: consider how ATP relates to cell in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_mitochondria_06",
+    "source": "biology/mitochondria/note_06",
+    "text": "Overview: Mitochondria are cell structures where much of the energy-releasing process of aerobic respiration occurs. Example note 6: consider how cell relates to respiration in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_mitochondria_07",
+    "source": "biology/mitochondria/note_07",
+    "text": "Key idea: Mitochondria are cell structures where much of the energy-releasing process of aerobic respiration occurs. In this note, the main terms are ATP, cell. Example note 7: consider how respiration relates to organelle in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_mitochondria_08",
+    "source": "biology/mitochondria/note_08",
+    "text": "Study note: Mitochondria are cell structures where much of the energy-releasing process of aerobic respiration occurs. Important related concepts include respiration, organelle. Example note 8: consider how organelle relates to ATP in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_mitochondria_09",
+    "source": "biology/mitochondria/note_09",
+    "text": "Application: Mitochondria are cell structures where much of the energy-releasing process of aerobic respiration occurs. This concept is useful when explaining ATP and cell. Example note 9: consider how ATP relates to cell in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_mitochondria_10",
+    "source": "biology/mitochondria/note_10",
+    "text": "Definition and context: Mitochondria are cell structures where much of the energy-releasing process of aerobic respiration occurs. It is often discussed alongside respiration and organelle. Example note 10: consider how cell relates to respiration in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_dna_01",
+    "source": "biology/dna/note_01",
+    "text": "Overview: DNA stores hereditary information using sequences of nucleotide bases that can be copied and expressed. Example note 1: consider how gene relates to nucleotide in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_dna_02",
+    "source": "biology/dna/note_02",
+    "text": "Key idea: DNA stores hereditary information using sequences of nucleotide bases that can be copied and expressed. In this note, the main terms are gene, nucleotide. Example note 2: consider how nucleotide relates to inheritance in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_dna_03",
+    "source": "biology/dna/note_03",
+    "text": "Study note: DNA stores hereditary information using sequences of nucleotide bases that can be copied and expressed. Important related concepts include inheritance, replication. Example note 3: consider how inheritance relates to replication in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_dna_04",
+    "source": "biology/dna/note_04",
+    "text": "Application: DNA stores hereditary information using sequences of nucleotide bases that can be copied and expressed. This concept is useful when explaining gene and nucleotide. Example note 4: consider how replication relates to gene in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_dna_05",
+    "source": "biology/dna/note_05",
+    "text": "Definition and context: DNA stores hereditary information using sequences of nucleotide bases that can be copied and expressed. It is often discussed alongside inheritance and replication. Example note 5: consider how gene relates to nucleotide in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_dna_06",
+    "source": "biology/dna/note_06",
+    "text": "Overview: DNA stores hereditary information using sequences of nucleotide bases that can be copied and expressed. Example note 6: consider how nucleotide relates to inheritance in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_dna_07",
+    "source": "biology/dna/note_07",
+    "text": "Key idea: DNA stores hereditary information using sequences of nucleotide bases that can be copied and expressed. In this note, the main terms are gene, nucleotide. Example note 7: consider how inheritance relates to replication in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_dna_08",
+    "source": "biology/dna/note_08",
+    "text": "Study note: DNA stores hereditary information using sequences of nucleotide bases that can be copied and expressed. Important related concepts include inheritance, replication. Example note 8: consider how replication relates to gene in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_dna_09",
+    "source": "biology/dna/note_09",
+    "text": "Application: DNA stores hereditary information using sequences of nucleotide bases that can be copied and expressed. This concept is useful when explaining gene and nucleotide. Example note 9: consider how gene relates to nucleotide in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_dna_10",
+    "source": "biology/dna/note_10",
+    "text": "Definition and context: DNA stores hereditary information using sequences of nucleotide bases that can be copied and expressed. It is often discussed alongside inheritance and replication. Example note 10: consider how nucleotide relates to inheritance in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_ecosystem_01",
+    "source": "biology/ecosystem/note_01",
+    "text": "Overview: An ecosystem includes organisms and the non-living parts of their environment interacting as a system. Example note 1: consider how food web relates to habitat in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_ecosystem_02",
+    "source": "biology/ecosystem/note_02",
+    "text": "Key idea: An ecosystem includes organisms and the non-living parts of their environment interacting as a system. In this note, the main terms are food web, habitat. Example note 2: consider how habitat relates to energy flow in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_ecosystem_03",
+    "source": "biology/ecosystem/note_03",
+    "text": "Study note: An ecosystem includes organisms and the non-living parts of their environment interacting as a system. Important related concepts include energy flow, biodiversity. Example note 3: consider how energy flow relates to biodiversity in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_ecosystem_04",
+    "source": "biology/ecosystem/note_04",
+    "text": "Application: An ecosystem includes organisms and the non-living parts of their environment interacting as a system. This concept is useful when explaining food web and habitat. Example note 4: consider how biodiversity relates to food web in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_ecosystem_05",
+    "source": "biology/ecosystem/note_05",
+    "text": "Definition and context: An ecosystem includes organisms and the non-living parts of their environment interacting as a system. It is often discussed alongside energy flow and biodiversity. Example note 5: consider how food web relates to habitat in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_ecosystem_06",
+    "source": "biology/ecosystem/note_06",
+    "text": "Overview: An ecosystem includes organisms and the non-living parts of their environment interacting as a system. Example note 6: consider how habitat relates to energy flow in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_ecosystem_07",
+    "source": "biology/ecosystem/note_07",
+    "text": "Key idea: An ecosystem includes organisms and the non-living parts of their environment interacting as a system. In this note, the main terms are food web, habitat. Example note 7: consider how energy flow relates to biodiversity in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_ecosystem_08",
+    "source": "biology/ecosystem/note_08",
+    "text": "Study note: An ecosystem includes organisms and the non-living parts of their environment interacting as a system. Important related concepts include energy flow, biodiversity. Example note 8: consider how biodiversity relates to food web in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_ecosystem_09",
+    "source": "biology/ecosystem/note_09",
+    "text": "Application: An ecosystem includes organisms and the non-living parts of their environment interacting as a system. This concept is useful when explaining food web and habitat. Example note 9: consider how food web relates to habitat in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_ecosystem_10",
+    "source": "biology/ecosystem/note_10",
+    "text": "Definition and context: An ecosystem includes organisms and the non-living parts of their environment interacting as a system. It is often discussed alongside energy flow and biodiversity. Example note 10: consider how habitat relates to energy flow in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_immune_response_01",
+    "source": "biology/immune_response/note_01",
+    "text": "Overview: The immune response involves cells and molecules that recognize and help defend the body against pathogens. Example note 1: consider how antibody relates to pathogen in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_immune_response_02",
+    "source": "biology/immune_response/note_02",
+    "text": "Key idea: The immune response involves cells and molecules that recognize and help defend the body against pathogens. In this note, the main terms are antibody, pathogen. Example note 2: consider how pathogen relates to immune cell in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_immune_response_03",
+    "source": "biology/immune_response/note_03",
+    "text": "Study note: The immune response involves cells and molecules that recognize and help defend the body against pathogens. Important related concepts include immune cell, defense. Example note 3: consider how immune cell relates to defense in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_immune_response_04",
+    "source": "biology/immune_response/note_04",
+    "text": "Application: The immune response involves cells and molecules that recognize and help defend the body against pathogens. This concept is useful when explaining antibody and pathogen. Example note 4: consider how defense relates to antibody in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_immune_response_05",
+    "source": "biology/immune_response/note_05",
+    "text": "Definition and context: The immune response involves cells and molecules that recognize and help defend the body against pathogens. It is often discussed alongside immune cell and defense. Example note 5: consider how antibody relates to pathogen in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_immune_response_06",
+    "source": "biology/immune_response/note_06",
+    "text": "Overview: The immune response involves cells and molecules that recognize and help defend the body against pathogens. Example note 6: consider how pathogen relates to immune cell in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_immune_response_07",
+    "source": "biology/immune_response/note_07",
+    "text": "Key idea: The immune response involves cells and molecules that recognize and help defend the body against pathogens. In this note, the main terms are antibody, pathogen. Example note 7: consider how immune cell relates to defense in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_immune_response_08",
+    "source": "biology/immune_response/note_08",
+    "text": "Study note: The immune response involves cells and molecules that recognize and help defend the body against pathogens. Important related concepts include immune cell, defense. Example note 8: consider how defense relates to antibody in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_immune_response_09",
+    "source": "biology/immune_response/note_09",
+    "text": "Application: The immune response involves cells and molecules that recognize and help defend the body against pathogens. This concept is useful when explaining antibody and pathogen. Example note 9: consider how antibody relates to pathogen in a classroom explanation."
+  },
+  {
+    "doc_id": "biology_immune_response_10",
+    "source": "biology/immune_response/note_10",
+    "text": "Definition and context: The immune response involves cells and molecules that recognize and help defend the body against pathogens. It is often discussed alongside immune cell and defense. Example note 10: consider how pathogen relates to immune cell in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_carbon_cycle_01",
+    "source": "environment/carbon_cycle/note_01",
+    "text": "Overview: The carbon cycle describes how carbon moves among the atmosphere, oceans, soil, rocks, and living organisms. Example note 1: consider how carbon dioxide relates to photosynthesis in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_carbon_cycle_02",
+    "source": "environment/carbon_cycle/note_02",
+    "text": "Key idea: The carbon cycle describes how carbon moves among the atmosphere, oceans, soil, rocks, and living organisms. In this note, the main terms are carbon dioxide, photosynthesis. Example note 2: consider how photosynthesis relates to ocean in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_carbon_cycle_03",
+    "source": "environment/carbon_cycle/note_03",
+    "text": "Study note: The carbon cycle describes how carbon moves among the atmosphere, oceans, soil, rocks, and living organisms. Important related concepts include ocean, decomposition. Example note 3: consider how ocean relates to decomposition in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_carbon_cycle_04",
+    "source": "environment/carbon_cycle/note_04",
+    "text": "Application: The carbon cycle describes how carbon moves among the atmosphere, oceans, soil, rocks, and living organisms. This concept is useful when explaining carbon dioxide and photosynthesis. Example note 4: consider how decomposition relates to carbon dioxide in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_carbon_cycle_05",
+    "source": "environment/carbon_cycle/note_05",
+    "text": "Definition and context: The carbon cycle describes how carbon moves among the atmosphere, oceans, soil, rocks, and living organisms. It is often discussed alongside ocean and decomposition. Example note 5: consider how carbon dioxide relates to photosynthesis in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_carbon_cycle_06",
+    "source": "environment/carbon_cycle/note_06",
+    "text": "Overview: The carbon cycle describes how carbon moves among the atmosphere, oceans, soil, rocks, and living organisms. Example note 6: consider how photosynthesis relates to ocean in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_carbon_cycle_07",
+    "source": "environment/carbon_cycle/note_07",
+    "text": "Key idea: The carbon cycle describes how carbon moves among the atmosphere, oceans, soil, rocks, and living organisms. In this note, the main terms are carbon dioxide, photosynthesis. Example note 7: consider how ocean relates to decomposition in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_carbon_cycle_08",
+    "source": "environment/carbon_cycle/note_08",
+    "text": "Study note: The carbon cycle describes how carbon moves among the atmosphere, oceans, soil, rocks, and living organisms. Important related concepts include ocean, decomposition. Example note 8: consider how decomposition relates to carbon dioxide in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_carbon_cycle_09",
+    "source": "environment/carbon_cycle/note_09",
+    "text": "Application: The carbon cycle describes how carbon moves among the atmosphere, oceans, soil, rocks, and living organisms. This concept is useful when explaining carbon dioxide and photosynthesis. Example note 9: consider how carbon dioxide relates to photosynthesis in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_carbon_cycle_10",
+    "source": "environment/carbon_cycle/note_10",
+    "text": "Definition and context: The carbon cycle describes how carbon moves among the atmosphere, oceans, soil, rocks, and living organisms. It is often discussed alongside ocean and decomposition. Example note 10: consider how photosynthesis relates to ocean in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_renewable_energy_01",
+    "source": "environment/renewable_energy/note_01",
+    "text": "Overview: Renewable energy comes from sources replenished naturally on a human timescale, such as sunlight and wind. Example note 1: consider how solar relates to wind in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_renewable_energy_02",
+    "source": "environment/renewable_energy/note_02",
+    "text": "Key idea: Renewable energy comes from sources replenished naturally on a human timescale, such as sunlight and wind. In this note, the main terms are solar, wind. Example note 2: consider how wind relates to hydropower in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_renewable_energy_03",
+    "source": "environment/renewable_energy/note_03",
+    "text": "Study note: Renewable energy comes from sources replenished naturally on a human timescale, such as sunlight and wind. Important related concepts include hydropower, sustainability. Example note 3: consider how hydropower relates to sustainability in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_renewable_energy_04",
+    "source": "environment/renewable_energy/note_04",
+    "text": "Application: Renewable energy comes from sources replenished naturally on a human timescale, such as sunlight and wind. This concept is useful when explaining solar and wind. Example note 4: consider how sustainability relates to solar in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_renewable_energy_05",
+    "source": "environment/renewable_energy/note_05",
+    "text": "Definition and context: Renewable energy comes from sources replenished naturally on a human timescale, such as sunlight and wind. It is often discussed alongside hydropower and sustainability. Example note 5: consider how solar relates to wind in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_renewable_energy_06",
+    "source": "environment/renewable_energy/note_06",
+    "text": "Overview: Renewable energy comes from sources replenished naturally on a human timescale, such as sunlight and wind. Example note 6: consider how wind relates to hydropower in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_renewable_energy_07",
+    "source": "environment/renewable_energy/note_07",
+    "text": "Key idea: Renewable energy comes from sources replenished naturally on a human timescale, such as sunlight and wind. In this note, the main terms are solar, wind. Example note 7: consider how hydropower relates to sustainability in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_renewable_energy_08",
+    "source": "environment/renewable_energy/note_08",
+    "text": "Study note: Renewable energy comes from sources replenished naturally on a human timescale, such as sunlight and wind. Important related concepts include hydropower, sustainability. Example note 8: consider how sustainability relates to solar in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_renewable_energy_09",
+    "source": "environment/renewable_energy/note_09",
+    "text": "Application: Renewable energy comes from sources replenished naturally on a human timescale, such as sunlight and wind. This concept is useful when explaining solar and wind. Example note 9: consider how solar relates to wind in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_renewable_energy_10",
+    "source": "environment/renewable_energy/note_10",
+    "text": "Definition and context: Renewable energy comes from sources replenished naturally on a human timescale, such as sunlight and wind. It is often discussed alongside hydropower and sustainability. Example note 10: consider how wind relates to hydropower in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_urban_heat_island_01",
+    "source": "environment/urban_heat_island/note_01",
+    "text": "Overview: An urban heat island is a city area that is warmer than nearby rural areas due to built surfaces and reduced vegetation. Example note 1: consider how urbanization relates to vegetation in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_urban_heat_island_02",
+    "source": "environment/urban_heat_island/note_02",
+    "text": "Key idea: An urban heat island is a city area that is warmer than nearby rural areas due to built surfaces and reduced vegetation. In this note, the main terms are urbanization, vegetation. Example note 2: consider how vegetation relates to temperature in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_urban_heat_island_03",
+    "source": "environment/urban_heat_island/note_03",
+    "text": "Study note: An urban heat island is a city area that is warmer than nearby rural areas due to built surfaces and reduced vegetation. Important related concepts include temperature, surface materials. Example note 3: consider how temperature relates to surface materials in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_urban_heat_island_04",
+    "source": "environment/urban_heat_island/note_04",
+    "text": "Application: An urban heat island is a city area that is warmer than nearby rural areas due to built surfaces and reduced vegetation. This concept is useful when explaining urbanization and vegetation. Example note 4: consider how surface materials relates to urbanization in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_urban_heat_island_05",
+    "source": "environment/urban_heat_island/note_05",
+    "text": "Definition and context: An urban heat island is a city area that is warmer than nearby rural areas due to built surfaces and reduced vegetation. It is often discussed alongside temperature and surface materials. Example note 5: consider how urbanization relates to vegetation in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_urban_heat_island_06",
+    "source": "environment/urban_heat_island/note_06",
+    "text": "Overview: An urban heat island is a city area that is warmer than nearby rural areas due to built surfaces and reduced vegetation. Example note 6: consider how vegetation relates to temperature in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_urban_heat_island_07",
+    "source": "environment/urban_heat_island/note_07",
+    "text": "Key idea: An urban heat island is a city area that is warmer than nearby rural areas due to built surfaces and reduced vegetation. In this note, the main terms are urbanization, vegetation. Example note 7: consider how temperature relates to surface materials in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_urban_heat_island_08",
+    "source": "environment/urban_heat_island/note_08",
+    "text": "Study note: An urban heat island is a city area that is warmer than nearby rural areas due to built surfaces and reduced vegetation. Important related concepts include temperature, surface materials. Example note 8: consider how surface materials relates to urbanization in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_urban_heat_island_09",
+    "source": "environment/urban_heat_island/note_09",
+    "text": "Application: An urban heat island is a city area that is warmer than nearby rural areas due to built surfaces and reduced vegetation. This concept is useful when explaining urbanization and vegetation. Example note 9: consider how urbanization relates to vegetation in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_urban_heat_island_10",
+    "source": "environment/urban_heat_island/note_10",
+    "text": "Definition and context: An urban heat island is a city area that is warmer than nearby rural areas due to built surfaces and reduced vegetation. It is often discussed alongside temperature and surface materials. Example note 10: consider how vegetation relates to temperature in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_water_cycle_01",
+    "source": "environment/water_cycle/note_01",
+    "text": "Overview: The water cycle moves water through evaporation, condensation, precipitation, and collection. Example note 1: consider how evaporation relates to cloud in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_water_cycle_02",
+    "source": "environment/water_cycle/note_02",
+    "text": "Key idea: The water cycle moves water through evaporation, condensation, precipitation, and collection. In this note, the main terms are evaporation, cloud. Example note 2: consider how cloud relates to rainfall in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_water_cycle_03",
+    "source": "environment/water_cycle/note_03",
+    "text": "Study note: The water cycle moves water through evaporation, condensation, precipitation, and collection. Important related concepts include rainfall, groundwater. Example note 3: consider how rainfall relates to groundwater in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_water_cycle_04",
+    "source": "environment/water_cycle/note_04",
+    "text": "Application: The water cycle moves water through evaporation, condensation, precipitation, and collection. This concept is useful when explaining evaporation and cloud. Example note 4: consider how groundwater relates to evaporation in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_water_cycle_05",
+    "source": "environment/water_cycle/note_05",
+    "text": "Definition and context: The water cycle moves water through evaporation, condensation, precipitation, and collection. It is often discussed alongside rainfall and groundwater. Example note 5: consider how evaporation relates to cloud in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_water_cycle_06",
+    "source": "environment/water_cycle/note_06",
+    "text": "Overview: The water cycle moves water through evaporation, condensation, precipitation, and collection. Example note 6: consider how cloud relates to rainfall in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_water_cycle_07",
+    "source": "environment/water_cycle/note_07",
+    "text": "Key idea: The water cycle moves water through evaporation, condensation, precipitation, and collection. In this note, the main terms are evaporation, cloud. Example note 7: consider how rainfall relates to groundwater in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_water_cycle_08",
+    "source": "environment/water_cycle/note_08",
+    "text": "Study note: The water cycle moves water through evaporation, condensation, precipitation, and collection. Important related concepts include rainfall, groundwater. Example note 8: consider how groundwater relates to evaporation in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_water_cycle_09",
+    "source": "environment/water_cycle/note_09",
+    "text": "Application: The water cycle moves water through evaporation, condensation, precipitation, and collection. This concept is useful when explaining evaporation and cloud. Example note 9: consider how evaporation relates to cloud in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_water_cycle_10",
+    "source": "environment/water_cycle/note_10",
+    "text": "Definition and context: The water cycle moves water through evaporation, condensation, precipitation, and collection. It is often discussed alongside rainfall and groundwater. Example note 10: consider how cloud relates to rainfall in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_biodiversity_01",
+    "source": "environment/biodiversity/note_01",
+    "text": "Overview: Biodiversity refers to variation among living organisms, including diversity within species, between species, and across ecosystems. Example note 1: consider how species relates to genetic diversity in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_biodiversity_02",
+    "source": "environment/biodiversity/note_02",
+    "text": "Key idea: Biodiversity refers to variation among living organisms, including diversity within species, between species, and across ecosystems. In this note, the main terms are species, genetic diversity. Example note 2: consider how genetic diversity relates to ecosystem in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_biodiversity_03",
+    "source": "environment/biodiversity/note_03",
+    "text": "Study note: Biodiversity refers to variation among living organisms, including diversity within species, between species, and across ecosystems. Important related concepts include ecosystem, conservation. Example note 3: consider how ecosystem relates to conservation in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_biodiversity_04",
+    "source": "environment/biodiversity/note_04",
+    "text": "Application: Biodiversity refers to variation among living organisms, including diversity within species, between species, and across ecosystems. This concept is useful when explaining species and genetic diversity. Example note 4: consider how conservation relates to species in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_biodiversity_05",
+    "source": "environment/biodiversity/note_05",
+    "text": "Definition and context: Biodiversity refers to variation among living organisms, including diversity within species, between species, and across ecosystems. It is often discussed alongside ecosystem and conservation. Example note 5: consider how species relates to genetic diversity in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_biodiversity_06",
+    "source": "environment/biodiversity/note_06",
+    "text": "Overview: Biodiversity refers to variation among living organisms, including diversity within species, between species, and across ecosystems. Example note 6: consider how genetic diversity relates to ecosystem in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_biodiversity_07",
+    "source": "environment/biodiversity/note_07",
+    "text": "Key idea: Biodiversity refers to variation among living organisms, including diversity within species, between species, and across ecosystems. In this note, the main terms are species, genetic diversity. Example note 7: consider how ecosystem relates to conservation in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_biodiversity_08",
+    "source": "environment/biodiversity/note_08",
+    "text": "Study note: Biodiversity refers to variation among living organisms, including diversity within species, between species, and across ecosystems. Important related concepts include ecosystem, conservation. Example note 8: consider how conservation relates to species in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_biodiversity_09",
+    "source": "environment/biodiversity/note_09",
+    "text": "Application: Biodiversity refers to variation among living organisms, including diversity within species, between species, and across ecosystems. This concept is useful when explaining species and genetic diversity. Example note 9: consider how species relates to genetic diversity in a classroom explanation."
+  },
+  {
+    "doc_id": "environment_biodiversity_10",
+    "source": "environment/biodiversity/note_10",
+    "text": "Definition and context: Biodiversity refers to variation among living organisms, including diversity within species, between species, and across ecosystems. It is often discussed alongside ecosystem and conservation. Example note 10: consider how genetic diversity relates to ecosystem in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_inflation_01",
+    "source": "economics/inflation/note_01",
+    "text": "Overview: Inflation is a sustained increase in the general price level, reducing the purchasing power of money over time. Example note 1: consider how consumer prices relates to purchasing power in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_inflation_02",
+    "source": "economics/inflation/note_02",
+    "text": "Key idea: Inflation is a sustained increase in the general price level, reducing the purchasing power of money over time. In this note, the main terms are consumer prices, purchasing power. Example note 2: consider how purchasing power relates to price index in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_inflation_03",
+    "source": "economics/inflation/note_03",
+    "text": "Study note: Inflation is a sustained increase in the general price level, reducing the purchasing power of money over time. Important related concepts include price index, monetary policy. Example note 3: consider how price index relates to monetary policy in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_inflation_04",
+    "source": "economics/inflation/note_04",
+    "text": "Application: Inflation is a sustained increase in the general price level, reducing the purchasing power of money over time. This concept is useful when explaining consumer prices and purchasing power. Example note 4: consider how monetary policy relates to consumer prices in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_inflation_05",
+    "source": "economics/inflation/note_05",
+    "text": "Definition and context: Inflation is a sustained increase in the general price level, reducing the purchasing power of money over time. It is often discussed alongside price index and monetary policy. Example note 5: consider how consumer prices relates to purchasing power in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_inflation_06",
+    "source": "economics/inflation/note_06",
+    "text": "Overview: Inflation is a sustained increase in the general price level, reducing the purchasing power of money over time. Example note 6: consider how purchasing power relates to price index in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_inflation_07",
+    "source": "economics/inflation/note_07",
+    "text": "Key idea: Inflation is a sustained increase in the general price level, reducing the purchasing power of money over time. In this note, the main terms are consumer prices, purchasing power. Example note 7: consider how price index relates to monetary policy in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_inflation_08",
+    "source": "economics/inflation/note_08",
+    "text": "Study note: Inflation is a sustained increase in the general price level, reducing the purchasing power of money over time. Important related concepts include price index, monetary policy. Example note 8: consider how monetary policy relates to consumer prices in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_inflation_09",
+    "source": "economics/inflation/note_09",
+    "text": "Application: Inflation is a sustained increase in the general price level, reducing the purchasing power of money over time. This concept is useful when explaining consumer prices and purchasing power. Example note 9: consider how consumer prices relates to purchasing power in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_inflation_10",
+    "source": "economics/inflation/note_10",
+    "text": "Definition and context: Inflation is a sustained increase in the general price level, reducing the purchasing power of money over time. It is often discussed alongside price index and monetary policy. Example note 10: consider how purchasing power relates to price index in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_opportunity_cost_01",
+    "source": "economics/opportunity_cost/note_01",
+    "text": "Overview: Opportunity cost is the value of the best alternative that is given up when a choice is made. Example note 1: consider how trade-off relates to scarcity in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_opportunity_cost_02",
+    "source": "economics/opportunity_cost/note_02",
+    "text": "Key idea: Opportunity cost is the value of the best alternative that is given up when a choice is made. In this note, the main terms are trade-off, scarcity. Example note 2: consider how scarcity relates to decision in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_opportunity_cost_03",
+    "source": "economics/opportunity_cost/note_03",
+    "text": "Study note: Opportunity cost is the value of the best alternative that is given up when a choice is made. Important related concepts include decision, alternative. Example note 3: consider how decision relates to alternative in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_opportunity_cost_04",
+    "source": "economics/opportunity_cost/note_04",
+    "text": "Application: Opportunity cost is the value of the best alternative that is given up when a choice is made. This concept is useful when explaining trade-off and scarcity. Example note 4: consider how alternative relates to trade-off in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_opportunity_cost_05",
+    "source": "economics/opportunity_cost/note_05",
+    "text": "Definition and context: Opportunity cost is the value of the best alternative that is given up when a choice is made. It is often discussed alongside decision and alternative. Example note 5: consider how trade-off relates to scarcity in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_opportunity_cost_06",
+    "source": "economics/opportunity_cost/note_06",
+    "text": "Overview: Opportunity cost is the value of the best alternative that is given up when a choice is made. Example note 6: consider how scarcity relates to decision in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_opportunity_cost_07",
+    "source": "economics/opportunity_cost/note_07",
+    "text": "Key idea: Opportunity cost is the value of the best alternative that is given up when a choice is made. In this note, the main terms are trade-off, scarcity. Example note 7: consider how decision relates to alternative in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_opportunity_cost_08",
+    "source": "economics/opportunity_cost/note_08",
+    "text": "Study note: Opportunity cost is the value of the best alternative that is given up when a choice is made. Important related concepts include decision, alternative. Example note 8: consider how alternative relates to trade-off in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_opportunity_cost_09",
+    "source": "economics/opportunity_cost/note_09",
+    "text": "Application: Opportunity cost is the value of the best alternative that is given up when a choice is made. This concept is useful when explaining trade-off and scarcity. Example note 9: consider how trade-off relates to scarcity in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_opportunity_cost_10",
+    "source": "economics/opportunity_cost/note_10",
+    "text": "Definition and context: Opportunity cost is the value of the best alternative that is given up when a choice is made. It is often discussed alongside decision and alternative. Example note 10: consider how scarcity relates to decision in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_supply_demand_01",
+    "source": "economics/supply_demand/note_01",
+    "text": "Overview: In a competitive market, price is influenced by the interaction between the quantity buyers want and the quantity sellers offer. Example note 1: consider how equilibrium relates to quantity in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_supply_demand_02",
+    "source": "economics/supply_demand/note_02",
+    "text": "Key idea: In a competitive market, price is influenced by the interaction between the quantity buyers want and the quantity sellers offer. In this note, the main terms are equilibrium, quantity. Example note 2: consider how quantity relates to market in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_supply_demand_03",
+    "source": "economics/supply_demand/note_03",
+    "text": "Study note: In a competitive market, price is influenced by the interaction between the quantity buyers want and the quantity sellers offer. Important related concepts include market, price. Example note 3: consider how market relates to price in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_supply_demand_04",
+    "source": "economics/supply_demand/note_04",
+    "text": "Application: In a competitive market, price is influenced by the interaction between the quantity buyers want and the quantity sellers offer. This concept is useful when explaining equilibrium and quantity. Example note 4: consider how price relates to equilibrium in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_supply_demand_05",
+    "source": "economics/supply_demand/note_05",
+    "text": "Definition and context: In a competitive market, price is influenced by the interaction between the quantity buyers want and the quantity sellers offer. It is often discussed alongside market and price. Example note 5: consider how equilibrium relates to quantity in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_supply_demand_06",
+    "source": "economics/supply_demand/note_06",
+    "text": "Overview: In a competitive market, price is influenced by the interaction between the quantity buyers want and the quantity sellers offer. Example note 6: consider how quantity relates to market in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_supply_demand_07",
+    "source": "economics/supply_demand/note_07",
+    "text": "Key idea: In a competitive market, price is influenced by the interaction between the quantity buyers want and the quantity sellers offer. In this note, the main terms are equilibrium, quantity. Example note 7: consider how market relates to price in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_supply_demand_08",
+    "source": "economics/supply_demand/note_08",
+    "text": "Study note: In a competitive market, price is influenced by the interaction between the quantity buyers want and the quantity sellers offer. Important related concepts include market, price. Example note 8: consider how price relates to equilibrium in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_supply_demand_09",
+    "source": "economics/supply_demand/note_09",
+    "text": "Application: In a competitive market, price is influenced by the interaction between the quantity buyers want and the quantity sellers offer. This concept is useful when explaining equilibrium and quantity. Example note 9: consider how equilibrium relates to quantity in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_supply_demand_10",
+    "source": "economics/supply_demand/note_10",
+    "text": "Definition and context: In a competitive market, price is influenced by the interaction between the quantity buyers want and the quantity sellers offer. It is often discussed alongside market and price. Example note 10: consider how quantity relates to market in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_comparative_advantage_01",
+    "source": "economics/comparative_advantage/note_01",
+    "text": "Overview: Comparative advantage exists when a producer can make a good at a lower opportunity cost than another producer. Example note 1: consider how trade relates to specialization in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_comparative_advantage_02",
+    "source": "economics/comparative_advantage/note_02",
+    "text": "Key idea: Comparative advantage exists when a producer can make a good at a lower opportunity cost than another producer. In this note, the main terms are trade, specialization. Example note 2: consider how specialization relates to opportunity cost in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_comparative_advantage_03",
+    "source": "economics/comparative_advantage/note_03",
+    "text": "Study note: Comparative advantage exists when a producer can make a good at a lower opportunity cost than another producer. Important related concepts include opportunity cost, productivity. Example note 3: consider how opportunity cost relates to productivity in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_comparative_advantage_04",
+    "source": "economics/comparative_advantage/note_04",
+    "text": "Application: Comparative advantage exists when a producer can make a good at a lower opportunity cost than another producer. This concept is useful when explaining trade and specialization. Example note 4: consider how productivity relates to trade in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_comparative_advantage_05",
+    "source": "economics/comparative_advantage/note_05",
+    "text": "Definition and context: Comparative advantage exists when a producer can make a good at a lower opportunity cost than another producer. It is often discussed alongside opportunity cost and productivity. Example note 5: consider how trade relates to specialization in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_comparative_advantage_06",
+    "source": "economics/comparative_advantage/note_06",
+    "text": "Overview: Comparative advantage exists when a producer can make a good at a lower opportunity cost than another producer. Example note 6: consider how specialization relates to opportunity cost in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_comparative_advantage_07",
+    "source": "economics/comparative_advantage/note_07",
+    "text": "Key idea: Comparative advantage exists when a producer can make a good at a lower opportunity cost than another producer. In this note, the main terms are trade, specialization. Example note 7: consider how opportunity cost relates to productivity in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_comparative_advantage_08",
+    "source": "economics/comparative_advantage/note_08",
+    "text": "Study note: Comparative advantage exists when a producer can make a good at a lower opportunity cost than another producer. Important related concepts include opportunity cost, productivity. Example note 8: consider how productivity relates to trade in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_comparative_advantage_09",
+    "source": "economics/comparative_advantage/note_09",
+    "text": "Application: Comparative advantage exists when a producer can make a good at a lower opportunity cost than another producer. This concept is useful when explaining trade and specialization. Example note 9: consider how trade relates to specialization in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_comparative_advantage_10",
+    "source": "economics/comparative_advantage/note_10",
+    "text": "Definition and context: Comparative advantage exists when a producer can make a good at a lower opportunity cost than another producer. It is often discussed alongside opportunity cost and productivity. Example note 10: consider how specialization relates to opportunity cost in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_public_goods_01",
+    "source": "economics/public_goods/note_01",
+    "text": "Overview: A public good is generally non-excludable and non-rivalrous, meaning people cannot easily be excluded and one person's use does not reduce another's. Example note 1: consider how free rider relates to non-rivalry in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_public_goods_02",
+    "source": "economics/public_goods/note_02",
+    "text": "Key idea: A public good is generally non-excludable and non-rivalrous, meaning people cannot easily be excluded and one person's use does not reduce another's. In this note, the main terms are free rider, non-rivalry. Example note 2: consider how non-rivalry relates to non-excludability in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_public_goods_03",
+    "source": "economics/public_goods/note_03",
+    "text": "Study note: A public good is generally non-excludable and non-rivalrous, meaning people cannot easily be excluded and one person's use does not reduce another's. Important related concepts include non-excludability, collective benefit. Example note 3: consider how non-excludability relates to collective benefit in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_public_goods_04",
+    "source": "economics/public_goods/note_04",
+    "text": "Application: A public good is generally non-excludable and non-rivalrous, meaning people cannot easily be excluded and one person's use does not reduce another's. This concept is useful when explaining free rider and non-rivalry. Example note 4: consider how collective benefit relates to free rider in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_public_goods_05",
+    "source": "economics/public_goods/note_05",
+    "text": "Definition and context: A public good is generally non-excludable and non-rivalrous, meaning people cannot easily be excluded and one person's use does not reduce another's. It is often discussed alongside non-excludability and collective benefit. Example note 5: consider how free rider relates to non-rivalry in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_public_goods_06",
+    "source": "economics/public_goods/note_06",
+    "text": "Overview: A public good is generally non-excludable and non-rivalrous, meaning people cannot easily be excluded and one person's use does not reduce another's. Example note 6: consider how non-rivalry relates to non-excludability in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_public_goods_07",
+    "source": "economics/public_goods/note_07",
+    "text": "Key idea: A public good is generally non-excludable and non-rivalrous, meaning people cannot easily be excluded and one person's use does not reduce another's. In this note, the main terms are free rider, non-rivalry. Example note 7: consider how non-excludability relates to collective benefit in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_public_goods_08",
+    "source": "economics/public_goods/note_08",
+    "text": "Study note: A public good is generally non-excludable and non-rivalrous, meaning people cannot easily be excluded and one person's use does not reduce another's. Important related concepts include non-excludability, collective benefit. Example note 8: consider how collective benefit relates to free rider in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_public_goods_09",
+    "source": "economics/public_goods/note_09",
+    "text": "Application: A public good is generally non-excludable and non-rivalrous, meaning people cannot easily be excluded and one person's use does not reduce another's. This concept is useful when explaining free rider and non-rivalry. Example note 9: consider how free rider relates to non-rivalry in a classroom explanation."
+  },
+  {
+    "doc_id": "economics_public_goods_10",
+    "source": "economics/public_goods/note_10",
+    "text": "Definition and context: A public good is generally non-excludable and non-rivalrous, meaning people cannot easily be excluded and one person's use does not reduce another's. It is often discussed alongside non-excludability and collective benefit. Example note 10: consider how non-rivalry relates to non-excludability in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_separation_powers_01",
+    "source": "history_civics/separation_powers/note_01",
+    "text": "Overview: Separation of powers divides government responsibilities among branches to limit the concentration of authority. Example note 1: consider how legislature relates to executive in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_separation_powers_02",
+    "source": "history_civics/separation_powers/note_02",
+    "text": "Key idea: Separation of powers divides government responsibilities among branches to limit the concentration of authority. In this note, the main terms are legislature, executive. Example note 2: consider how executive relates to judiciary in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_separation_powers_03",
+    "source": "history_civics/separation_powers/note_03",
+    "text": "Study note: Separation of powers divides government responsibilities among branches to limit the concentration of authority. Important related concepts include judiciary, checks and balances. Example note 3: consider how judiciary relates to checks and balances in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_separation_powers_04",
+    "source": "history_civics/separation_powers/note_04",
+    "text": "Application: Separation of powers divides government responsibilities among branches to limit the concentration of authority. This concept is useful when explaining legislature and executive. Example note 4: consider how checks and balances relates to legislature in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_separation_powers_05",
+    "source": "history_civics/separation_powers/note_05",
+    "text": "Definition and context: Separation of powers divides government responsibilities among branches to limit the concentration of authority. It is often discussed alongside judiciary and checks and balances. Example note 5: consider how legislature relates to executive in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_separation_powers_06",
+    "source": "history_civics/separation_powers/note_06",
+    "text": "Overview: Separation of powers divides government responsibilities among branches to limit the concentration of authority. Example note 6: consider how executive relates to judiciary in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_separation_powers_07",
+    "source": "history_civics/separation_powers/note_07",
+    "text": "Key idea: Separation of powers divides government responsibilities among branches to limit the concentration of authority. In this note, the main terms are legislature, executive. Example note 7: consider how judiciary relates to checks and balances in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_separation_powers_08",
+    "source": "history_civics/separation_powers/note_08",
+    "text": "Study note: Separation of powers divides government responsibilities among branches to limit the concentration of authority. Important related concepts include judiciary, checks and balances. Example note 8: consider how checks and balances relates to legislature in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_separation_powers_09",
+    "source": "history_civics/separation_powers/note_09",
+    "text": "Application: Separation of powers divides government responsibilities among branches to limit the concentration of authority. This concept is useful when explaining legislature and executive. Example note 9: consider how legislature relates to executive in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_separation_powers_10",
+    "source": "history_civics/separation_powers/note_10",
+    "text": "Definition and context: Separation of powers divides government responsibilities among branches to limit the concentration of authority. It is often discussed alongside judiciary and checks and balances. Example note 10: consider how executive relates to judiciary in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_industrial_revolution_01",
+    "source": "history_civics/industrial_revolution/note_01",
+    "text": "Overview: The Industrial Revolution involved a major shift toward mechanized production, factories, and new forms of transport. Example note 1: consider how manufacturing relates to steam power in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_industrial_revolution_02",
+    "source": "history_civics/industrial_revolution/note_02",
+    "text": "Key idea: The Industrial Revolution involved a major shift toward mechanized production, factories, and new forms of transport. In this note, the main terms are manufacturing, steam power. Example note 2: consider how steam power relates to urbanization in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_industrial_revolution_03",
+    "source": "history_civics/industrial_revolution/note_03",
+    "text": "Study note: The Industrial Revolution involved a major shift toward mechanized production, factories, and new forms of transport. Important related concepts include urbanization, factory. Example note 3: consider how urbanization relates to factory in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_industrial_revolution_04",
+    "source": "history_civics/industrial_revolution/note_04",
+    "text": "Application: The Industrial Revolution involved a major shift toward mechanized production, factories, and new forms of transport. This concept is useful when explaining manufacturing and steam power. Example note 4: consider how factory relates to manufacturing in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_industrial_revolution_05",
+    "source": "history_civics/industrial_revolution/note_05",
+    "text": "Definition and context: The Industrial Revolution involved a major shift toward mechanized production, factories, and new forms of transport. It is often discussed alongside urbanization and factory. Example note 5: consider how manufacturing relates to steam power in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_industrial_revolution_06",
+    "source": "history_civics/industrial_revolution/note_06",
+    "text": "Overview: The Industrial Revolution involved a major shift toward mechanized production, factories, and new forms of transport. Example note 6: consider how steam power relates to urbanization in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_industrial_revolution_07",
+    "source": "history_civics/industrial_revolution/note_07",
+    "text": "Key idea: The Industrial Revolution involved a major shift toward mechanized production, factories, and new forms of transport. In this note, the main terms are manufacturing, steam power. Example note 7: consider how urbanization relates to factory in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_industrial_revolution_08",
+    "source": "history_civics/industrial_revolution/note_08",
+    "text": "Study note: The Industrial Revolution involved a major shift toward mechanized production, factories, and new forms of transport. Important related concepts include urbanization, factory. Example note 8: consider how factory relates to manufacturing in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_industrial_revolution_09",
+    "source": "history_civics/industrial_revolution/note_09",
+    "text": "Application: The Industrial Revolution involved a major shift toward mechanized production, factories, and new forms of transport. This concept is useful when explaining manufacturing and steam power. Example note 9: consider how manufacturing relates to steam power in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_industrial_revolution_10",
+    "source": "history_civics/industrial_revolution/note_10",
+    "text": "Definition and context: The Industrial Revolution involved a major shift toward mechanized production, factories, and new forms of transport. It is often discussed alongside urbanization and factory. Example note 10: consider how steam power relates to urbanization in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_constitution_01",
+    "source": "history_civics/constitution/note_01",
+    "text": "Overview: A constitution establishes the basic principles, institutions, and rules by which a state is governed. Example note 1: consider how fundamental law relates to rights in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_constitution_02",
+    "source": "history_civics/constitution/note_02",
+    "text": "Key idea: A constitution establishes the basic principles, institutions, and rules by which a state is governed. In this note, the main terms are fundamental law, rights. Example note 2: consider how rights relates to institutions in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_constitution_03",
+    "source": "history_civics/constitution/note_03",
+    "text": "Study note: A constitution establishes the basic principles, institutions, and rules by which a state is governed. Important related concepts include institutions, government. Example note 3: consider how institutions relates to government in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_constitution_04",
+    "source": "history_civics/constitution/note_04",
+    "text": "Application: A constitution establishes the basic principles, institutions, and rules by which a state is governed. This concept is useful when explaining fundamental law and rights. Example note 4: consider how government relates to fundamental law in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_constitution_05",
+    "source": "history_civics/constitution/note_05",
+    "text": "Definition and context: A constitution establishes the basic principles, institutions, and rules by which a state is governed. It is often discussed alongside institutions and government. Example note 5: consider how fundamental law relates to rights in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_constitution_06",
+    "source": "history_civics/constitution/note_06",
+    "text": "Overview: A constitution establishes the basic principles, institutions, and rules by which a state is governed. Example note 6: consider how rights relates to institutions in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_constitution_07",
+    "source": "history_civics/constitution/note_07",
+    "text": "Key idea: A constitution establishes the basic principles, institutions, and rules by which a state is governed. In this note, the main terms are fundamental law, rights. Example note 7: consider how institutions relates to government in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_constitution_08",
+    "source": "history_civics/constitution/note_08",
+    "text": "Study note: A constitution establishes the basic principles, institutions, and rules by which a state is governed. Important related concepts include institutions, government. Example note 8: consider how government relates to fundamental law in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_constitution_09",
+    "source": "history_civics/constitution/note_09",
+    "text": "Application: A constitution establishes the basic principles, institutions, and rules by which a state is governed. This concept is useful when explaining fundamental law and rights. Example note 9: consider how fundamental law relates to rights in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_constitution_10",
+    "source": "history_civics/constitution/note_10",
+    "text": "Definition and context: A constitution establishes the basic principles, institutions, and rules by which a state is governed. It is often discussed alongside institutions and government. Example note 10: consider how rights relates to institutions in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_primary_source_01",
+    "source": "history_civics/primary_source/note_01",
+    "text": "Overview: A primary source is evidence created during the period or event being studied by a participant or contemporary observer. Example note 1: consider how historical evidence relates to diary in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_primary_source_02",
+    "source": "history_civics/primary_source/note_02",
+    "text": "Key idea: A primary source is evidence created during the period or event being studied by a participant or contemporary observer. In this note, the main terms are historical evidence, diary. Example note 2: consider how diary relates to document in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_primary_source_03",
+    "source": "history_civics/primary_source/note_03",
+    "text": "Study note: A primary source is evidence created during the period or event being studied by a participant or contemporary observer. Important related concepts include document, eyewitness. Example note 3: consider how document relates to eyewitness in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_primary_source_04",
+    "source": "history_civics/primary_source/note_04",
+    "text": "Application: A primary source is evidence created during the period or event being studied by a participant or contemporary observer. This concept is useful when explaining historical evidence and diary. Example note 4: consider how eyewitness relates to historical evidence in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_primary_source_05",
+    "source": "history_civics/primary_source/note_05",
+    "text": "Definition and context: A primary source is evidence created during the period or event being studied by a participant or contemporary observer. It is often discussed alongside document and eyewitness. Example note 5: consider how historical evidence relates to diary in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_primary_source_06",
+    "source": "history_civics/primary_source/note_06",
+    "text": "Overview: A primary source is evidence created during the period or event being studied by a participant or contemporary observer. Example note 6: consider how diary relates to document in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_primary_source_07",
+    "source": "history_civics/primary_source/note_07",
+    "text": "Key idea: A primary source is evidence created during the period or event being studied by a participant or contemporary observer. In this note, the main terms are historical evidence, diary. Example note 7: consider how document relates to eyewitness in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_primary_source_08",
+    "source": "history_civics/primary_source/note_08",
+    "text": "Study note: A primary source is evidence created during the period or event being studied by a participant or contemporary observer. Important related concepts include document, eyewitness. Example note 8: consider how eyewitness relates to historical evidence in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_primary_source_09",
+    "source": "history_civics/primary_source/note_09",
+    "text": "Application: A primary source is evidence created during the period or event being studied by a participant or contemporary observer. This concept is useful when explaining historical evidence and diary. Example note 9: consider how historical evidence relates to diary in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_primary_source_10",
+    "source": "history_civics/primary_source/note_10",
+    "text": "Definition and context: A primary source is evidence created during the period or event being studied by a participant or contemporary observer. It is often discussed alongside document and eyewitness. Example note 10: consider how diary relates to document in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_federalism_01",
+    "source": "history_civics/federalism/note_01",
+    "text": "Overview: Federalism is a system in which governing authority is divided between a central government and regional governments. Example note 1: consider how division of powers relates to states in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_federalism_02",
+    "source": "history_civics/federalism/note_02",
+    "text": "Key idea: Federalism is a system in which governing authority is divided between a central government and regional governments. In this note, the main terms are division of powers, states. Example note 2: consider how states relates to central government in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_federalism_03",
+    "source": "history_civics/federalism/note_03",
+    "text": "Study note: Federalism is a system in which governing authority is divided between a central government and regional governments. Important related concepts include central government, jurisdiction. Example note 3: consider how central government relates to jurisdiction in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_federalism_04",
+    "source": "history_civics/federalism/note_04",
+    "text": "Application: Federalism is a system in which governing authority is divided between a central government and regional governments. This concept is useful when explaining division of powers and states. Example note 4: consider how jurisdiction relates to division of powers in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_federalism_05",
+    "source": "history_civics/federalism/note_05",
+    "text": "Definition and context: Federalism is a system in which governing authority is divided between a central government and regional governments. It is often discussed alongside central government and jurisdiction. Example note 5: consider how division of powers relates to states in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_federalism_06",
+    "source": "history_civics/federalism/note_06",
+    "text": "Overview: Federalism is a system in which governing authority is divided between a central government and regional governments. Example note 6: consider how states relates to central government in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_federalism_07",
+    "source": "history_civics/federalism/note_07",
+    "text": "Key idea: Federalism is a system in which governing authority is divided between a central government and regional governments. In this note, the main terms are division of powers, states. Example note 7: consider how central government relates to jurisdiction in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_federalism_08",
+    "source": "history_civics/federalism/note_08",
+    "text": "Study note: Federalism is a system in which governing authority is divided between a central government and regional governments. Important related concepts include central government, jurisdiction. Example note 8: consider how jurisdiction relates to division of powers in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_federalism_09",
+    "source": "history_civics/federalism/note_09",
+    "text": "Application: Federalism is a system in which governing authority is divided between a central government and regional governments. This concept is useful when explaining division of powers and states. Example note 9: consider how division of powers relates to states in a classroom explanation."
+  },
+  {
+    "doc_id": "history_civics_federalism_10",
+    "source": "history_civics/federalism/note_10",
+    "text": "Definition and context: Federalism is a system in which governing authority is divided between a central government and regional governments. It is often discussed alongside central government and jurisdiction. Example note 10: consider how states relates to central government in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_monsoon_01",
+    "source": "geography/monsoon/note_01",
+    "text": "Overview: A monsoon is a seasonal wind pattern associated with a pronounced seasonal change in precipitation. Example note 1: consider how seasonal winds relates to rainfall in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_monsoon_02",
+    "source": "geography/monsoon/note_02",
+    "text": "Key idea: A monsoon is a seasonal wind pattern associated with a pronounced seasonal change in precipitation. In this note, the main terms are seasonal winds, rainfall. Example note 2: consider how rainfall relates to land-sea heating in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_monsoon_03",
+    "source": "geography/monsoon/note_03",
+    "text": "Study note: A monsoon is a seasonal wind pattern associated with a pronounced seasonal change in precipitation. Important related concepts include land-sea heating, climate. Example note 3: consider how land-sea heating relates to climate in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_monsoon_04",
+    "source": "geography/monsoon/note_04",
+    "text": "Application: A monsoon is a seasonal wind pattern associated with a pronounced seasonal change in precipitation. This concept is useful when explaining seasonal winds and rainfall. Example note 4: consider how climate relates to seasonal winds in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_monsoon_05",
+    "source": "geography/monsoon/note_05",
+    "text": "Definition and context: A monsoon is a seasonal wind pattern associated with a pronounced seasonal change in precipitation. It is often discussed alongside land-sea heating and climate. Example note 5: consider how seasonal winds relates to rainfall in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_monsoon_06",
+    "source": "geography/monsoon/note_06",
+    "text": "Overview: A monsoon is a seasonal wind pattern associated with a pronounced seasonal change in precipitation. Example note 6: consider how rainfall relates to land-sea heating in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_monsoon_07",
+    "source": "geography/monsoon/note_07",
+    "text": "Key idea: A monsoon is a seasonal wind pattern associated with a pronounced seasonal change in precipitation. In this note, the main terms are seasonal winds, rainfall. Example note 7: consider how land-sea heating relates to climate in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_monsoon_08",
+    "source": "geography/monsoon/note_08",
+    "text": "Study note: A monsoon is a seasonal wind pattern associated with a pronounced seasonal change in precipitation. Important related concepts include land-sea heating, climate. Example note 8: consider how climate relates to seasonal winds in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_monsoon_09",
+    "source": "geography/monsoon/note_09",
+    "text": "Application: A monsoon is a seasonal wind pattern associated with a pronounced seasonal change in precipitation. This concept is useful when explaining seasonal winds and rainfall. Example note 9: consider how seasonal winds relates to rainfall in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_monsoon_10",
+    "source": "geography/monsoon/note_10",
+    "text": "Definition and context: A monsoon is a seasonal wind pattern associated with a pronounced seasonal change in precipitation. It is often discussed alongside land-sea heating and climate. Example note 10: consider how rainfall relates to land-sea heating in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_plate_tectonics_01",
+    "source": "geography/plate_tectonics/note_01",
+    "text": "Overview: Plate tectonics explains the movement of large lithospheric plates and many related geological processes. Example note 1: consider how lithosphere relates to earthquake in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_plate_tectonics_02",
+    "source": "geography/plate_tectonics/note_02",
+    "text": "Key idea: Plate tectonics explains the movement of large lithospheric plates and many related geological processes. In this note, the main terms are lithosphere, earthquake. Example note 2: consider how earthquake relates to volcano in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_plate_tectonics_03",
+    "source": "geography/plate_tectonics/note_03",
+    "text": "Study note: Plate tectonics explains the movement of large lithospheric plates and many related geological processes. Important related concepts include volcano, continental drift. Example note 3: consider how volcano relates to continental drift in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_plate_tectonics_04",
+    "source": "geography/plate_tectonics/note_04",
+    "text": "Application: Plate tectonics explains the movement of large lithospheric plates and many related geological processes. This concept is useful when explaining lithosphere and earthquake. Example note 4: consider how continental drift relates to lithosphere in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_plate_tectonics_05",
+    "source": "geography/plate_tectonics/note_05",
+    "text": "Definition and context: Plate tectonics explains the movement of large lithospheric plates and many related geological processes. It is often discussed alongside volcano and continental drift. Example note 5: consider how lithosphere relates to earthquake in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_plate_tectonics_06",
+    "source": "geography/plate_tectonics/note_06",
+    "text": "Overview: Plate tectonics explains the movement of large lithospheric plates and many related geological processes. Example note 6: consider how earthquake relates to volcano in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_plate_tectonics_07",
+    "source": "geography/plate_tectonics/note_07",
+    "text": "Key idea: Plate tectonics explains the movement of large lithospheric plates and many related geological processes. In this note, the main terms are lithosphere, earthquake. Example note 7: consider how volcano relates to continental drift in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_plate_tectonics_08",
+    "source": "geography/plate_tectonics/note_08",
+    "text": "Study note: Plate tectonics explains the movement of large lithospheric plates and many related geological processes. Important related concepts include volcano, continental drift. Example note 8: consider how continental drift relates to lithosphere in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_plate_tectonics_09",
+    "source": "geography/plate_tectonics/note_09",
+    "text": "Application: Plate tectonics explains the movement of large lithospheric plates and many related geological processes. This concept is useful when explaining lithosphere and earthquake. Example note 9: consider how lithosphere relates to earthquake in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_plate_tectonics_10",
+    "source": "geography/plate_tectonics/note_10",
+    "text": "Definition and context: Plate tectonics explains the movement of large lithospheric plates and many related geological processes. It is often discussed alongside volcano and continental drift. Example note 10: consider how earthquake relates to volcano in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_watershed_01",
+    "source": "geography/watershed/note_01",
+    "text": "Overview: A watershed is an area of land that drains rainfall and streams toward a common outlet. Example note 1: consider how drainage basin relates to river in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_watershed_02",
+    "source": "geography/watershed/note_02",
+    "text": "Key idea: A watershed is an area of land that drains rainfall and streams toward a common outlet. In this note, the main terms are drainage basin, river. Example note 2: consider how river relates to runoff in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_watershed_03",
+    "source": "geography/watershed/note_03",
+    "text": "Study note: A watershed is an area of land that drains rainfall and streams toward a common outlet. Important related concepts include runoff, divide. Example note 3: consider how runoff relates to divide in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_watershed_04",
+    "source": "geography/watershed/note_04",
+    "text": "Application: A watershed is an area of land that drains rainfall and streams toward a common outlet. This concept is useful when explaining drainage basin and river. Example note 4: consider how divide relates to drainage basin in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_watershed_05",
+    "source": "geography/watershed/note_05",
+    "text": "Definition and context: A watershed is an area of land that drains rainfall and streams toward a common outlet. It is often discussed alongside runoff and divide. Example note 5: consider how drainage basin relates to river in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_watershed_06",
+    "source": "geography/watershed/note_06",
+    "text": "Overview: A watershed is an area of land that drains rainfall and streams toward a common outlet. Example note 6: consider how river relates to runoff in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_watershed_07",
+    "source": "geography/watershed/note_07",
+    "text": "Key idea: A watershed is an area of land that drains rainfall and streams toward a common outlet. In this note, the main terms are drainage basin, river. Example note 7: consider how runoff relates to divide in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_watershed_08",
+    "source": "geography/watershed/note_08",
+    "text": "Study note: A watershed is an area of land that drains rainfall and streams toward a common outlet. Important related concepts include runoff, divide. Example note 8: consider how divide relates to drainage basin in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_watershed_09",
+    "source": "geography/watershed/note_09",
+    "text": "Application: A watershed is an area of land that drains rainfall and streams toward a common outlet. This concept is useful when explaining drainage basin and river. Example note 9: consider how drainage basin relates to river in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_watershed_10",
+    "source": "geography/watershed/note_10",
+    "text": "Definition and context: A watershed is an area of land that drains rainfall and streams toward a common outlet. It is often discussed alongside runoff and divide. Example note 10: consider how river relates to runoff in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_latitude_01",
+    "source": "geography/latitude/note_01",
+    "text": "Overview: Latitude measures angular distance north or south of the equator and helps describe location and climate patterns. Example note 1: consider how equator relates to parallels in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_latitude_02",
+    "source": "geography/latitude/note_02",
+    "text": "Key idea: Latitude measures angular distance north or south of the equator and helps describe location and climate patterns. In this note, the main terms are equator, parallels. Example note 2: consider how parallels relates to hemisphere in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_latitude_03",
+    "source": "geography/latitude/note_03",
+    "text": "Study note: Latitude measures angular distance north or south of the equator and helps describe location and climate patterns. Important related concepts include hemisphere, location. Example note 3: consider how hemisphere relates to location in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_latitude_04",
+    "source": "geography/latitude/note_04",
+    "text": "Application: Latitude measures angular distance north or south of the equator and helps describe location and climate patterns. This concept is useful when explaining equator and parallels. Example note 4: consider how location relates to equator in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_latitude_05",
+    "source": "geography/latitude/note_05",
+    "text": "Definition and context: Latitude measures angular distance north or south of the equator and helps describe location and climate patterns. It is often discussed alongside hemisphere and location. Example note 5: consider how equator relates to parallels in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_latitude_06",
+    "source": "geography/latitude/note_06",
+    "text": "Overview: Latitude measures angular distance north or south of the equator and helps describe location and climate patterns. Example note 6: consider how parallels relates to hemisphere in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_latitude_07",
+    "source": "geography/latitude/note_07",
+    "text": "Key idea: Latitude measures angular distance north or south of the equator and helps describe location and climate patterns. In this note, the main terms are equator, parallels. Example note 7: consider how hemisphere relates to location in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_latitude_08",
+    "source": "geography/latitude/note_08",
+    "text": "Study note: Latitude measures angular distance north or south of the equator and helps describe location and climate patterns. Important related concepts include hemisphere, location. Example note 8: consider how location relates to equator in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_latitude_09",
+    "source": "geography/latitude/note_09",
+    "text": "Application: Latitude measures angular distance north or south of the equator and helps describe location and climate patterns. This concept is useful when explaining equator and parallels. Example note 9: consider how equator relates to parallels in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_latitude_10",
+    "source": "geography/latitude/note_10",
+    "text": "Definition and context: Latitude measures angular distance north or south of the equator and helps describe location and climate patterns. It is often discussed alongside hemisphere and location. Example note 10: consider how parallels relates to hemisphere in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_migration_01",
+    "source": "geography/migration/note_01",
+    "text": "Overview: Migration is the movement of people from one place to another, temporarily or permanently, for varied reasons. Example note 1: consider how population relates to push factors in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_migration_02",
+    "source": "geography/migration/note_02",
+    "text": "Key idea: Migration is the movement of people from one place to another, temporarily or permanently, for varied reasons. In this note, the main terms are population, push factors. Example note 2: consider how push factors relates to pull factors in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_migration_03",
+    "source": "geography/migration/note_03",
+    "text": "Study note: Migration is the movement of people from one place to another, temporarily or permanently, for varied reasons. Important related concepts include pull factors, movement. Example note 3: consider how pull factors relates to movement in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_migration_04",
+    "source": "geography/migration/note_04",
+    "text": "Application: Migration is the movement of people from one place to another, temporarily or permanently, for varied reasons. This concept is useful when explaining population and push factors. Example note 4: consider how movement relates to population in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_migration_05",
+    "source": "geography/migration/note_05",
+    "text": "Definition and context: Migration is the movement of people from one place to another, temporarily or permanently, for varied reasons. It is often discussed alongside pull factors and movement. Example note 5: consider how population relates to push factors in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_migration_06",
+    "source": "geography/migration/note_06",
+    "text": "Overview: Migration is the movement of people from one place to another, temporarily or permanently, for varied reasons. Example note 6: consider how push factors relates to pull factors in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_migration_07",
+    "source": "geography/migration/note_07",
+    "text": "Key idea: Migration is the movement of people from one place to another, temporarily or permanently, for varied reasons. In this note, the main terms are population, push factors. Example note 7: consider how pull factors relates to movement in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_migration_08",
+    "source": "geography/migration/note_08",
+    "text": "Study note: Migration is the movement of people from one place to another, temporarily or permanently, for varied reasons. Important related concepts include pull factors, movement. Example note 8: consider how movement relates to population in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_migration_09",
+    "source": "geography/migration/note_09",
+    "text": "Application: Migration is the movement of people from one place to another, temporarily or permanently, for varied reasons. This concept is useful when explaining population and push factors. Example note 9: consider how population relates to push factors in a classroom explanation."
+  },
+  {
+    "doc_id": "geography_migration_10",
+    "source": "geography/migration/note_10",
+    "text": "Definition and context: Migration is the movement of people from one place to another, temporarily or permanently, for varied reasons. It is often discussed alongside pull factors and movement. Example note 10: consider how push factors relates to pull factors in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_hypothesis_01",
+    "source": "research_methods/hypothesis/note_01",
+    "text": "Overview: A hypothesis is a clear, testable statement that proposes an expected relationship or outcome. Example note 1: consider how prediction relates to testable in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_hypothesis_02",
+    "source": "research_methods/hypothesis/note_02",
+    "text": "Key idea: A hypothesis is a clear, testable statement that proposes an expected relationship or outcome. In this note, the main terms are prediction, testable. Example note 2: consider how testable relates to variables in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_hypothesis_03",
+    "source": "research_methods/hypothesis/note_03",
+    "text": "Study note: A hypothesis is a clear, testable statement that proposes an expected relationship or outcome. Important related concepts include variables, experiment. Example note 3: consider how variables relates to experiment in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_hypothesis_04",
+    "source": "research_methods/hypothesis/note_04",
+    "text": "Application: A hypothesis is a clear, testable statement that proposes an expected relationship or outcome. This concept is useful when explaining prediction and testable. Example note 4: consider how experiment relates to prediction in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_hypothesis_05",
+    "source": "research_methods/hypothesis/note_05",
+    "text": "Definition and context: A hypothesis is a clear, testable statement that proposes an expected relationship or outcome. It is often discussed alongside variables and experiment. Example note 5: consider how prediction relates to testable in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_hypothesis_06",
+    "source": "research_methods/hypothesis/note_06",
+    "text": "Overview: A hypothesis is a clear, testable statement that proposes an expected relationship or outcome. Example note 6: consider how testable relates to variables in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_hypothesis_07",
+    "source": "research_methods/hypothesis/note_07",
+    "text": "Key idea: A hypothesis is a clear, testable statement that proposes an expected relationship or outcome. In this note, the main terms are prediction, testable. Example note 7: consider how variables relates to experiment in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_hypothesis_08",
+    "source": "research_methods/hypothesis/note_08",
+    "text": "Study note: A hypothesis is a clear, testable statement that proposes an expected relationship or outcome. Important related concepts include variables, experiment. Example note 8: consider how experiment relates to prediction in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_hypothesis_09",
+    "source": "research_methods/hypothesis/note_09",
+    "text": "Application: A hypothesis is a clear, testable statement that proposes an expected relationship or outcome. This concept is useful when explaining prediction and testable. Example note 9: consider how prediction relates to testable in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_hypothesis_10",
+    "source": "research_methods/hypothesis/note_10",
+    "text": "Definition and context: A hypothesis is a clear, testable statement that proposes an expected relationship or outcome. It is often discussed alongside variables and experiment. Example note 10: consider how testable relates to variables in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_control_group_01",
+    "source": "research_methods/control_group/note_01",
+    "text": "Overview: A control group provides a comparison condition in an experiment and does not receive the treatment being tested. Example note 1: consider how comparison relates to treatment in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_control_group_02",
+    "source": "research_methods/control_group/note_02",
+    "text": "Key idea: A control group provides a comparison condition in an experiment and does not receive the treatment being tested. In this note, the main terms are comparison, treatment. Example note 2: consider how treatment relates to experiment in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_control_group_03",
+    "source": "research_methods/control_group/note_03",
+    "text": "Study note: A control group provides a comparison condition in an experiment and does not receive the treatment being tested. Important related concepts include experiment, baseline. Example note 3: consider how experiment relates to baseline in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_control_group_04",
+    "source": "research_methods/control_group/note_04",
+    "text": "Application: A control group provides a comparison condition in an experiment and does not receive the treatment being tested. This concept is useful when explaining comparison and treatment. Example note 4: consider how baseline relates to comparison in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_control_group_05",
+    "source": "research_methods/control_group/note_05",
+    "text": "Definition and context: A control group provides a comparison condition in an experiment and does not receive the treatment being tested. It is often discussed alongside experiment and baseline. Example note 5: consider how comparison relates to treatment in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_control_group_06",
+    "source": "research_methods/control_group/note_06",
+    "text": "Overview: A control group provides a comparison condition in an experiment and does not receive the treatment being tested. Example note 6: consider how treatment relates to experiment in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_control_group_07",
+    "source": "research_methods/control_group/note_07",
+    "text": "Key idea: A control group provides a comparison condition in an experiment and does not receive the treatment being tested. In this note, the main terms are comparison, treatment. Example note 7: consider how experiment relates to baseline in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_control_group_08",
+    "source": "research_methods/control_group/note_08",
+    "text": "Study note: A control group provides a comparison condition in an experiment and does not receive the treatment being tested. Important related concepts include experiment, baseline. Example note 8: consider how baseline relates to comparison in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_control_group_09",
+    "source": "research_methods/control_group/note_09",
+    "text": "Application: A control group provides a comparison condition in an experiment and does not receive the treatment being tested. This concept is useful when explaining comparison and treatment. Example note 9: consider how comparison relates to treatment in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_control_group_10",
+    "source": "research_methods/control_group/note_10",
+    "text": "Definition and context: A control group provides a comparison condition in an experiment and does not receive the treatment being tested. It is often discussed alongside experiment and baseline. Example note 10: consider how treatment relates to experiment in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_sampling_bias_01",
+    "source": "research_methods/sampling_bias/note_01",
+    "text": "Overview: Sampling bias occurs when the selection process systematically makes some members of a population more likely to be included than others. Example note 1: consider how representativeness relates to survey in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_sampling_bias_02",
+    "source": "research_methods/sampling_bias/note_02",
+    "text": "Key idea: Sampling bias occurs when the selection process systematically makes some members of a population more likely to be included than others. In this note, the main terms are representativeness, survey. Example note 2: consider how survey relates to selection in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_sampling_bias_03",
+    "source": "research_methods/sampling_bias/note_03",
+    "text": "Study note: Sampling bias occurs when the selection process systematically makes some members of a population more likely to be included than others. Important related concepts include selection, population. Example note 3: consider how selection relates to population in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_sampling_bias_04",
+    "source": "research_methods/sampling_bias/note_04",
+    "text": "Application: Sampling bias occurs when the selection process systematically makes some members of a population more likely to be included than others. This concept is useful when explaining representativeness and survey. Example note 4: consider how population relates to representativeness in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_sampling_bias_05",
+    "source": "research_methods/sampling_bias/note_05",
+    "text": "Definition and context: Sampling bias occurs when the selection process systematically makes some members of a population more likely to be included than others. It is often discussed alongside selection and population. Example note 5: consider how representativeness relates to survey in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_sampling_bias_06",
+    "source": "research_methods/sampling_bias/note_06",
+    "text": "Overview: Sampling bias occurs when the selection process systematically makes some members of a population more likely to be included than others. Example note 6: consider how survey relates to selection in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_sampling_bias_07",
+    "source": "research_methods/sampling_bias/note_07",
+    "text": "Key idea: Sampling bias occurs when the selection process systematically makes some members of a population more likely to be included than others. In this note, the main terms are representativeness, survey. Example note 7: consider how selection relates to population in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_sampling_bias_08",
+    "source": "research_methods/sampling_bias/note_08",
+    "text": "Study note: Sampling bias occurs when the selection process systematically makes some members of a population more likely to be included than others. Important related concepts include selection, population. Example note 8: consider how population relates to representativeness in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_sampling_bias_09",
+    "source": "research_methods/sampling_bias/note_09",
+    "text": "Application: Sampling bias occurs when the selection process systematically makes some members of a population more likely to be included than others. This concept is useful when explaining representativeness and survey. Example note 9: consider how representativeness relates to survey in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_sampling_bias_10",
+    "source": "research_methods/sampling_bias/note_10",
+    "text": "Definition and context: Sampling bias occurs when the selection process systematically makes some members of a population more likely to be included than others. It is often discussed alongside selection and population. Example note 10: consider how survey relates to selection in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_confidence_interval_01",
+    "source": "research_methods/confidence_interval/note_01",
+    "text": "Overview: A confidence interval is a range produced by a statistical procedure that, over repeated samples, captures the target parameter at a stated rate. Example note 1: consider how uncertainty relates to estimate in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_confidence_interval_02",
+    "source": "research_methods/confidence_interval/note_02",
+    "text": "Key idea: A confidence interval is a range produced by a statistical procedure that, over repeated samples, captures the target parameter at a stated rate. In this note, the main terms are uncertainty, estimate. Example note 2: consider how estimate relates to sampling in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_confidence_interval_03",
+    "source": "research_methods/confidence_interval/note_03",
+    "text": "Study note: A confidence interval is a range produced by a statistical procedure that, over repeated samples, captures the target parameter at a stated rate. Important related concepts include sampling, statistical inference. Example note 3: consider how sampling relates to statistical inference in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_confidence_interval_04",
+    "source": "research_methods/confidence_interval/note_04",
+    "text": "Application: A confidence interval is a range produced by a statistical procedure that, over repeated samples, captures the target parameter at a stated rate. This concept is useful when explaining uncertainty and estimate. Example note 4: consider how statistical inference relates to uncertainty in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_confidence_interval_05",
+    "source": "research_methods/confidence_interval/note_05",
+    "text": "Definition and context: A confidence interval is a range produced by a statistical procedure that, over repeated samples, captures the target parameter at a stated rate. It is often discussed alongside sampling and statistical inference. Example note 5: consider how uncertainty relates to estimate in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_confidence_interval_06",
+    "source": "research_methods/confidence_interval/note_06",
+    "text": "Overview: A confidence interval is a range produced by a statistical procedure that, over repeated samples, captures the target parameter at a stated rate. Example note 6: consider how estimate relates to sampling in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_confidence_interval_07",
+    "source": "research_methods/confidence_interval/note_07",
+    "text": "Key idea: A confidence interval is a range produced by a statistical procedure that, over repeated samples, captures the target parameter at a stated rate. In this note, the main terms are uncertainty, estimate. Example note 7: consider how sampling relates to statistical inference in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_confidence_interval_08",
+    "source": "research_methods/confidence_interval/note_08",
+    "text": "Study note: A confidence interval is a range produced by a statistical procedure that, over repeated samples, captures the target parameter at a stated rate. Important related concepts include sampling, statistical inference. Example note 8: consider how statistical inference relates to uncertainty in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_confidence_interval_09",
+    "source": "research_methods/confidence_interval/note_09",
+    "text": "Application: A confidence interval is a range produced by a statistical procedure that, over repeated samples, captures the target parameter at a stated rate. This concept is useful when explaining uncertainty and estimate. Example note 9: consider how uncertainty relates to estimate in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_confidence_interval_10",
+    "source": "research_methods/confidence_interval/note_10",
+    "text": "Definition and context: A confidence interval is a range produced by a statistical procedure that, over repeated samples, captures the target parameter at a stated rate. It is often discussed alongside sampling and statistical inference. Example note 10: consider how estimate relates to sampling in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_reproducibility_01",
+    "source": "research_methods/reproducibility/note_01",
+    "text": "Overview: Reproducibility concerns whether an analysis can be repeated using the same data, methods, and computational details. Example note 1: consider how replication relates to code in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_reproducibility_02",
+    "source": "research_methods/reproducibility/note_02",
+    "text": "Key idea: Reproducibility concerns whether an analysis can be repeated using the same data, methods, and computational details. In this note, the main terms are replication, code. Example note 2: consider how code relates to data in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_reproducibility_03",
+    "source": "research_methods/reproducibility/note_03",
+    "text": "Study note: Reproducibility concerns whether an analysis can be repeated using the same data, methods, and computational details. Important related concepts include data, transparency. Example note 3: consider how data relates to transparency in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_reproducibility_04",
+    "source": "research_methods/reproducibility/note_04",
+    "text": "Application: Reproducibility concerns whether an analysis can be repeated using the same data, methods, and computational details. This concept is useful when explaining replication and code. Example note 4: consider how transparency relates to replication in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_reproducibility_05",
+    "source": "research_methods/reproducibility/note_05",
+    "text": "Definition and context: Reproducibility concerns whether an analysis can be repeated using the same data, methods, and computational details. It is often discussed alongside data and transparency. Example note 5: consider how replication relates to code in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_reproducibility_06",
+    "source": "research_methods/reproducibility/note_06",
+    "text": "Overview: Reproducibility concerns whether an analysis can be repeated using the same data, methods, and computational details. Example note 6: consider how code relates to data in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_reproducibility_07",
+    "source": "research_methods/reproducibility/note_07",
+    "text": "Key idea: Reproducibility concerns whether an analysis can be repeated using the same data, methods, and computational details. In this note, the main terms are replication, code. Example note 7: consider how data relates to transparency in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_reproducibility_08",
+    "source": "research_methods/reproducibility/note_08",
+    "text": "Study note: Reproducibility concerns whether an analysis can be repeated using the same data, methods, and computational details. Important related concepts include data, transparency. Example note 8: consider how transparency relates to replication in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_reproducibility_09",
+    "source": "research_methods/reproducibility/note_09",
+    "text": "Application: Reproducibility concerns whether an analysis can be repeated using the same data, methods, and computational details. This concept is useful when explaining replication and code. Example note 9: consider how replication relates to code in a classroom explanation."
+  },
+  {
+    "doc_id": "research_methods_reproducibility_10",
+    "source": "research_methods/reproducibility/note_10",
+    "text": "Definition and context: Reproducibility concerns whether an analysis can be repeated using the same data, methods, and computational details. It is often discussed alongside data and transparency. Example note 10: consider how code relates to data in a classroom explanation."
+  }
+]
